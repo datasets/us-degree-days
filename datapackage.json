@@ -1,7 +1,7 @@
 {
   "name": "us-degree-days",
   "title": "US Heating and Cooling Degree Days by State since 1895",
-  "description": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s, and 2024 had both the fewest heating degree days and the most cooling degree days since records began in 1895. Monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information.",
+  "description": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s, 2024 had the fewest heating degree days of any full year since 1895, and 2026 passed 2024's record cooling total by November. Monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -22,7 +22,7 @@
     {
       "name": "other-pd",
       "title": "US Government work (NOAA NCEI), public domain in the US. Credit NOAA National Centers for Environmental Information.",
-      "path": "https://www.weather.gov/disclaimer"
+      "path": "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/state-readme.txt"
     }
   ],
   "sources": [
@@ -160,8 +160,8 @@
   "views": [
     {
       "name": "heating-cooling",
-      "title": "The US now needs about 16% less heating and 29% more cooling than in the early 1900s",
-      "description": "Heating degree days (blue) and cooling degree days (orange) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating and the most cooling degree days on record.",
+      "title": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s",
+      "description": "Heating degree days (blue) and cooling degree days (orange) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating degree days of any full year; 2026 passed 2024's record cooling total by November.",
       "resourceName": "annual",
       "specType": "plot",
       "spec": {

@@ -1,10 +1,10 @@
-Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s. Over 2016-2025 the contiguous US averaged about 4,000 heating degree days a year, down from 4,750 in 1901-1930, and 1,500 cooling degree days, up from 1,150. 2024 set both records: the fewest heating degree days (3,700) and the most cooling degree days (1,600) since 1895. This dataset has monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information (NCEI).
+Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s. Over 2016-2025 the contiguous US averaged about 4,000 heating degree days a year, down from 4,750 in 1901-1930, and 1,500 cooling degree days, up from 1,150. 2024 had the fewest heating degree days of any full year since 1895 (3,700) and a record 1,600 cooling degree days, a total 2026 had already passed by November (1,640, with December still to come). This dataset has monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information (NCEI).
 
 ## What stands out
 
-- **The South warmed most in heating terms.** Comparing 2016-2025 with 1901-1930, Florida needs about 36% less heating, California 23%, Arizona 22% and Texas 21%; the northern Plains (Montana, the Dakotas) about 9% less.
-- **Cooling rose most where it was already hot.** Florida gained about 900 cooling degree days a year and Arizona about 750.
-- **2024 broke records in many states.** Ten states had their lowest heating degree days on record that year, and five their highest cooling degree days.
+- **Heating needs fell most, in percentage terms, across the southern tier.** Comparing 2016-2025 with 1901-1930, Florida needs about 36% less heating, California 23%, Arizona 22% and Texas 21%; the northern Plains (Montana, the Dakotas) about 9% less.
+- **Cooling rose most, in degree days, where it was already hot.** Florida gained about 900 cooling degree days a year and Arizona about 750; in the Northeast and Northwest cooling roughly doubled, from a low base.
+- **Records keep falling.** Ten states had their lowest heating degree days of any full year in 2024; by November 2026, 11 states, among them Texas, California and Arizona, had already passed their highest full-year cooling total on record.
 
 ## Data
 
@@ -17,15 +17,15 @@ A degree day measures how far, and for how long, the day's mean temperature sits
 
 - **Weighted by population, not area.** State, regional and national figures weight each place by its 2010 Census population, so they track where people live; the weights are fixed, so the changes come from the weather, not from people moving south.
 - **Estimated from monthly temperatures.** NCEI derives degree days from adjusted monthly mean temperatures with a statistical method, for climate monitoring. They can differ from official degree day publications built from daily station data.
-- **Recent months get revised.** NCEI updates the last two calendar years each month.
+- **Recent months get revised.** NCEI updates the last two calendar years each month, and revises the whole record when the dataset version changes.
 
 ## Source and licence
 
-NOAA National Centers for Environmental Information, [nClimDiv](https://www.ncei.noaa.gov/pub/data/cirs/climdiv/) statewide, regional and national degree day files (`climdiv-hddcst` and `climdiv-cddcst`, version dated 7 December 2026), retrieved 19 December 2026 and archived in `archive/` with NCEI's file description. The national figures are the same as NCEI's [Climate at a Glance](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/hdd/1/0/1895-2026) series.
+NOAA National Centers for Environmental Information, [nClimDiv](https://www.ncei.noaa.gov/pub/data/cirs/climdiv/) statewide, regional and national degree day files (`climdiv-hddcst` and `climdiv-cddcst`; the version in `archive/`, with NCEI's file description, was dated 7 December 2026 at first publication on 19 December 2026). The national figures are the same as NCEI's [Climate at a Glance](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/hdd/1/0/1895-2026) series.
 
 US Government work, public domain in the US. Credit NOAA National Centers for Environmental Information.
 
-Changes made here: fixed-width files reshaped to one row per month and area, heating and cooling joined, state and region names added from NCEI's code table, missing months dropped, and yearly totals summed from complete years. Alaska and Hawaii have no degree day values in the source.
+Changes made here: fixed-width files reshaped to one row per month and area, heating and cooling joined, state and region names added from NCEI's code table, missing months dropped, and yearly totals summed from complete years. Alaska and Hawaii have no degree day values in the source; NCEI's four National Weather Service regions in the same files are left out.
 
 ## Upkeep
 

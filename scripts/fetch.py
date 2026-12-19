@@ -20,16 +20,22 @@ def get(url):
 def main():
     base, listing = get(BASE)
     base = base if base.endswith("/") else base + "/"
+    got = {}
     for kind in ("hddcst", "cddcst"):
-        names = sorted(set(re.findall(rf'href="(climdiv-{kind}-v[\d.]+-\d{{8}})"', listing.decode())))
+        names = set(re.findall(rf'href="(climdiv-{kind}-v[\d.]+-\d{{8}})"', listing.decode()))
         if not names:
             raise SystemExit(f"no {kind} file in {BASE}")
-        _, body = get(base + names[-1])
+        newest = max(names, key=lambda n: n[-8:])  # by the version date at the end of the name
+        _, body = get(base + newest)
         if not body.startswith(b"001") or len(body) < 500_000:
-            raise SystemExit(f"{names[-1]}: not a degree day file")
+            raise SystemExit(f"{newest}: not a degree day file")
+        got[kind] = (newest, body)
+    if got["hddcst"][0][-8:] != got["cddcst"][0][-8:]:
+        raise SystemExit(f"heating and cooling files have different dates: {got['hddcst'][0]} {got['cddcst'][0]}")
+    for kind, (name, body) in got.items():  # replace only once both are in hand
         for old in (ROOT / "archive").glob(f"climdiv-{kind}-*"):
             old.unlink()
-        (ROOT / "archive" / names[-1]).write_bytes(body)
+        (ROOT / "archive" / name).write_bytes(body)
     _, readme = get(base + "state-readme.txt")
     (ROOT / "archive" / "state-readme.txt").write_bytes(readme)
 

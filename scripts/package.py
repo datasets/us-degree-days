@@ -11,7 +11,7 @@ CDD = F("cooling_degree_days", "integer", "Cooling degree days (°F, base 65°F)
 pkg = {
     "name": "us-degree-days",
     "title": "US Heating and Cooling Degree Days by State since 1895",
-    "description": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s, and 2024 had both the fewest heating degree days and the most cooling degree days since records began in 1895. Monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information.",
+    "description": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s, 2024 had the fewest heating degree days of any full year since 1895, and 2026 passed 2024's record cooling total by November. Monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information.",
     "status": "monitored",
     "version": "2026.12.0",
     "keywords": [
@@ -20,7 +20,7 @@ pkg = {
         "degree days 2024 record", "monthly degree days by state", "base 65F degree days",
     ],
     "licenses": [{"name": "other-pd", "title": "US Government work (NOAA NCEI), public domain in the US. Credit NOAA National Centers for Environmental Information.",
-                  "path": "https://www.weather.gov/disclaimer"}],
+                  "path": "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/state-readme.txt"}],
     "sources": [{"title": "NOAA National Centers for Environmental Information (NCEI), nClimDiv statewide, regional and national heating and cooling degree days (climdiv-hddcst, climdiv-cddcst)", "path": SRC},
                 {"title": "NOAA NCEI, Climate at a Glance: national time series (same national figures)", "path": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/hdd/1/0/1895-2026"}],
     "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/update.yml", "maxLagDays": 75,
@@ -36,8 +36,8 @@ pkg = {
     ],
     "views": [{
         "name": "heating-cooling",
-        "title": "The US now needs about 16% less heating and 29% more cooling than in the early 1900s",
-        "description": "Heating degree days (blue) and cooling degree days (orange) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating and the most cooling degree days on record.",
+        "title": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s",
+        "description": "Heating degree days (blue) and cooling degree days (orange) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating degree days of any full year; 2026 passed 2024's record cooling total by November.",
         "resourceName": "annual",
         "specType": "plot",
         "spec": {
