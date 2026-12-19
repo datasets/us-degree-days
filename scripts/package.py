@@ -11,7 +11,7 @@ CDD = F("cooling_degree_days", "integer", "Cooling degree days (°F, base 65°F)
 pkg = {
     "name": "us-degree-days",
     "title": "US Heating and Cooling Degree Days by State since 1895",
-    "description": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s, 2024 had the fewest heating degree days of any full year since 1895, and 2026 passed 2024's record cooling total by November. Monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information.",
+    "description": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s. 2024 had the fewest heating degree days of any full year since 1895, and 2026 passed 2024's record cooling total by November. Monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information.",
     "status": "monitored",
     "version": "2026.12.0",
     "keywords": [
