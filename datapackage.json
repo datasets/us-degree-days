@@ -161,7 +161,7 @@
     {
       "name": "heating-cooling",
       "title": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s",
-      "description": "Heating degree days (blue) and cooling degree days (orange) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating degree days of any full year; 2026 passed 2024's record cooling total by November.",
+      "description": "Heating degree days (grey) and cooling degree days (black) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating degree days of any full year; 2026 passed 2024's record cooling total by November.",
       "resourceName": "annual",
       "specType": "plot",
       "spec": {
@@ -184,8 +184,8 @@
             "type": "line",
             "x": "year",
             "y": "heating_degree_days",
-            "stroke": "#2563eb",
-            "strokeWidth": 2,
+            "stroke": "#8b929d",
+            "strokeWidth": 1.5,
             "filter": {
               "field": "area",
               "eq": "Contiguous US"
@@ -195,8 +195,8 @@
             "type": "line",
             "x": "year",
             "y": "cooling_degree_days",
-            "stroke": "#ea580c",
-            "strokeWidth": 2,
+            "stroke": "#111827",
+            "strokeWidth": 1.5,
             "filter": {
               "field": "area",
               "eq": "Contiguous US"
@@ -219,7 +219,7 @@
             "x": "x",
             "y": "y",
             "text": "t",
-            "fontSize": 13
+            "fontSize": 11
           }
         ]
       }
