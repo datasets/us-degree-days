@@ -47,15 +47,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1895,West Virginia,state,5909,806
 1895,Wisconsin,state,8507,499
 1895,Wyoming,state,9632,107
-1895,Northeast,region,7295,298
-1895,East North Central,region,6752,546
-1895,Central,region,7315,768
-1895,Southeast,region,7418,840
-1895,West North Central,region,3324,1852
-1895,South,region,4165,1564
-1895,Southwest,region,2824,2327
-1895,Northwest,region,5824,1107
-1895,West,region,4108,414
+1895,New England,region,7295,298
+1895,Middle Atlantic,region,6752,546
+1895,East North Central,region,7315,768
+1895,West North Central,region,7418,840
+1895,South Atlantic,region,3324,1852
+1895,East South Central,region,4165,1564
+1895,West South Central,region,2824,2327
+1895,Mountain,region,5824,1107
+1895,Pacific,region,4108,414
 1895,Contiguous US,nation,5092,1149
 1896,Alabama,state,2719,2208
 1896,Arizona,state,1907,2616
@@ -105,15 +105,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1896,West Virginia,state,5200,880
 1896,Wisconsin,state,7916,547
 1896,Wyoming,state,8990,182
-1896,Northeast,region,7328,322
-1896,East North Central,region,6473,556
-1896,Central,region,6568,739
-1896,Southeast,region,6995,884
-1896,West North Central,region,2881,2038
-1896,South,region,3492,1777
-1896,Southwest,region,2291,2747
-1896,Northwest,region,5306,1224
-1896,West,region,3933,533
+1896,New England,region,7328,322
+1896,Middle Atlantic,region,6473,556
+1896,East North Central,region,6568,739
+1896,West North Central,region,6995,884
+1896,South Atlantic,region,2881,2038
+1896,East South Central,region,3492,1777
+1896,West South Central,region,2291,2747
+1896,Mountain,region,5306,1224
+1896,Pacific,region,3933,533
 1896,Contiguous US,nation,4661,1280
 1897,Alabama,state,2592,2064
 1897,Arizona,state,2432,2554
@@ -163,15 +163,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1897,West Virginia,state,5201,723
 1897,Wisconsin,state,8101,481
 1897,Wyoming,state,9078,173
-1897,Northeast,region,7120,257
-1897,East North Central,region,6322,441
-1897,Central,region,6741,683
-1897,Southeast,region,7246,943
-1897,West North Central,region,2787,1915
-1897,South,region,3401,1679
-1897,Southwest,region,2298,2580
-1897,Northwest,region,5603,1191
-1897,West,region,4194,553
+1897,New England,region,7120,257
+1897,Middle Atlantic,region,6322,441
+1897,East North Central,region,6741,683
+1897,West North Central,region,7246,943
+1897,South Atlantic,region,2787,1915
+1897,East South Central,region,3401,1679
+1897,West South Central,region,2298,2580
+1897,Mountain,region,5603,1191
+1897,Pacific,region,4194,553
 1897,Contiguous US,nation,4711,1209
 1898,Alabama,state,2940,2008
 1898,Arizona,state,2438,2680
@@ -221,15 +221,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1898,West Virginia,state,5273,955
 1898,Wisconsin,state,7913,498
 1898,Wyoming,state,9334,216
-1898,Northeast,region,6919,380
-1898,East North Central,region,6117,664
-1898,Central,region,6632,790
-1898,Southeast,region,7146,877
-1898,West North Central,region,2872,2040
-1898,South,region,3653,1736
-1898,Southwest,region,2423,2403
-1898,Northwest,region,5827,1264
-1898,West,region,4100,548
+1898,New England,region,6919,380
+1898,Middle Atlantic,region,6117,664
+1898,East North Central,region,6632,790
+1898,West North Central,region,7146,877
+1898,South Atlantic,region,2872,2040
+1898,East South Central,region,3653,1736
+1898,West South Central,region,2423,2403
+1898,Mountain,region,5827,1264
+1898,Pacific,region,4100,548
 1898,Contiguous US,nation,4704,1264
 1899,Alabama,state,2994,2128
 1899,Arizona,state,2301,2408
@@ -279,15 +279,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1899,West Virginia,state,5448,863
 1899,Wisconsin,state,8239,502
 1899,Wyoming,state,9577,147
-1899,Northeast,region,7178,318
-1899,East North Central,region,6454,558
-1899,Central,region,6802,773
-1899,Southeast,region,7420,912
-1899,West North Central,region,2977,2019
-1899,South,region,3812,1784
-1899,Southwest,region,2615,2620
-1899,Northwest,region,5668,1101
-1899,West,region,4078,436
+1899,New England,region,7178,318
+1899,Middle Atlantic,region,6454,558
+1899,East North Central,region,6802,773
+1899,West North Central,region,7420,912
+1899,South Atlantic,region,2977,2019
+1899,East South Central,region,3812,1784
+1899,West South Central,region,2615,2620
+1899,Mountain,region,5668,1101
+1899,Pacific,region,4078,436
 1899,Contiguous US,nation,4842,1244
 1900,Alabama,state,2837,2067
 1900,Arizona,state,1969,2435
@@ -337,15 +337,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1900,West Virginia,state,5198,1101
 1900,Wisconsin,state,7793,591
 1900,Wyoming,state,8197,262
-1900,Northeast,region,6988,411
-1900,East North Central,region,6204,745
-1900,Central,region,6570,881
-1900,Southeast,region,6716,1048
-1900,West North Central,region,2907,2132
-1900,South,region,3594,1814
-1900,Southwest,region,2206,2557
-1900,Northwest,region,5011,1142
-1900,West,region,3615,424
+1900,New England,region,6988,411
+1900,Middle Atlantic,region,6204,745
+1900,East North Central,region,6570,881
+1900,West North Central,region,6716,1048
+1900,South Atlantic,region,2907,2132
+1900,East South Central,region,3594,1814
+1900,West South Central,region,2206,2557
+1900,Mountain,region,5011,1142
+1900,Pacific,region,3615,424
 1900,Contiguous US,nation,4521,1315
 1901,Alabama,state,3366,1812
 1901,Arizona,state,2232,2488
@@ -395,15 +395,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1901,West Virginia,state,5883,898
 1901,Wisconsin,state,8206,654
 1901,Wyoming,state,8697,259
-1901,Northeast,region,7464,411
-1901,East North Central,region,6815,664
-1901,Central,region,7143,882
-1901,Southeast,region,7076,1167
-1901,West North Central,region,3387,1793
-1901,South,region,4157,1589
-1901,Southwest,region,2333,2599
-1901,Northwest,region,5260,1221
-1901,West,region,3907,493
+1901,New England,region,7464,411
+1901,Middle Atlantic,region,6815,664
+1901,East North Central,region,7143,882
+1901,West North Central,region,7076,1167
+1901,South Atlantic,region,3387,1793
+1901,East South Central,region,4157,1589
+1901,West South Central,region,2333,2599
+1901,Mountain,region,5260,1221
+1901,Pacific,region,3907,493
 1901,Contiguous US,nation,4937,1251
 1902,Alabama,state,2980,2235
 1902,Arizona,state,2310,2519
@@ -453,15 +453,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1902,West Virginia,state,5418,716
 1902,Wisconsin,state,7806,339
 1902,Wyoming,state,8907,125
-1902,Northeast,region,7057,162
-1902,East North Central,region,6357,387
-1902,Central,region,6680,561
-1902,Southeast,region,7046,737
-1902,West North Central,region,3041,1961
-1902,South,region,3732,1763
-1902,Southwest,region,2297,2671
-1902,Northwest,region,5398,1143
-1902,West,region,4206,433
+1902,New England,region,7057,162
+1902,Middle Atlantic,region,6357,387
+1902,East North Central,region,6680,561
+1902,West North Central,region,7046,737
+1902,South Atlantic,region,3041,1961
+1902,East South Central,region,3732,1763
+1902,West South Central,region,2297,2671
+1902,Mountain,region,5398,1143
+1902,Pacific,region,4206,433
 1902,Contiguous US,nation,4748,1170
 1903,Alabama,state,3027,1723
 1903,Arizona,state,2419,2506
@@ -511,15 +511,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1903,West Virginia,state,5519,699
 1903,Wisconsin,state,8216,310
 1903,Wyoming,state,9337,134
-1903,Northeast,region,7153,166
-1903,East North Central,region,6372,337
-1903,Central,region,6910,541
-1903,Southeast,region,7303,661
-1903,West North Central,region,3035,1724
-1903,South,region,3802,1426
-1903,Southwest,region,2536,2040
-1903,Northwest,region,5765,1126
-1903,West,region,4135,436
+1903,New England,region,7153,166
+1903,Middle Atlantic,region,6372,337
+1903,East North Central,region,6910,541
+1903,West North Central,region,7303,661
+1903,South Atlantic,region,3035,1724
+1903,East South Central,region,3802,1426
+1903,West South Central,region,2536,2040
+1903,Mountain,region,5765,1126
+1903,Pacific,region,4135,436
 1903,Contiguous US,nation,4852,1010
 1904,Alabama,state,2936,1846
 1904,Arizona,state,2140,2518
@@ -569,15 +569,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1904,West Virginia,state,5844,665
 1904,Wisconsin,state,8821,301
 1904,Wyoming,state,8537,116
-1904,Northeast,region,8159,236
-1904,East North Central,region,7357,409
-1904,Central,region,7537,499
-1904,Southeast,region,7427,649
-1904,West North Central,region,3313,1747
-1904,South,region,3830,1488
-1904,Southwest,region,2154,2380
-1904,Northwest,region,5239,1112
-1904,West,region,3831,547
+1904,New England,region,8159,236
+1904,Middle Atlantic,region,7357,409
+1904,East North Central,region,7537,499
+1904,West North Central,region,7427,649
+1904,South Atlantic,region,3313,1747
+1904,East South Central,region,3830,1488
+1904,West South Central,region,2154,2380
+1904,Mountain,region,5239,1112
+1904,Pacific,region,3831,547
 1904,Contiguous US,nation,5048,1082
 1905,Alabama,state,3149,2037
 1905,Arizona,state,2338,2543
@@ -627,15 +627,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1905,West Virginia,state,5600,778
 1905,Wisconsin,state,8354,384
 1905,Wyoming,state,9153,141
-1905,Northeast,region,7523,263
-1905,East North Central,region,6708,477
-1905,Central,region,7059,638
-1905,Southeast,region,7333,825
-1905,West North Central,region,3132,1983
-1905,South,region,3936,1663
-1905,Southwest,region,2764,2539
-1905,Northwest,region,5613,1143
-1905,West,region,3884,468
+1905,New England,region,7523,263
+1905,Middle Atlantic,region,6708,477
+1905,East North Central,region,7059,638
+1905,West North Central,region,7333,825
+1905,South Atlantic,region,3132,1983
+1905,East South Central,region,3936,1663
+1905,West South Central,region,2764,2539
+1905,Mountain,region,5613,1143
+1905,Pacific,region,3884,468
 1905,Contiguous US,nation,4942,1190
 1906,Alabama,state,2819,1974
 1906,Arizona,state,2232,2470
@@ -685,15 +685,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1906,West Virginia,state,5189,916
 1906,Wisconsin,state,7832,489
 1906,Wyoming,state,8914,119
-1906,Northeast,region,7145,354
-1906,East North Central,region,6310,623
-1906,Central,region,6619,748
-1906,Southeast,region,6996,810
-1906,West North Central,region,2894,1920
-1906,South,region,3628,1631
-1906,Southwest,region,2376,2319
-1906,Northwest,region,5437,1083
-1906,West,region,3907,565
+1906,New England,region,7145,354
+1906,Middle Atlantic,region,6310,623
+1906,East North Central,region,6619,748
+1906,West North Central,region,6996,810
+1906,South Atlantic,region,2894,1920
+1906,East South Central,region,3628,1631
+1906,West South Central,region,2376,2319
+1906,Mountain,region,5437,1083
+1906,Pacific,region,3907,565
 1906,Contiguous US,nation,4664,1198
 1907,Alabama,state,2586,1918
 1907,Arizona,state,2049,2412
@@ -743,15 +743,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1907,West Virginia,state,5500,573
 1907,Wisconsin,state,8406,318
 1907,Wyoming,state,8794,124
-1907,Northeast,region,7712,245
-1907,East North Central,region,6939,375
-1907,Central,region,7087,491
-1907,Southeast,region,7223,745
-1907,West North Central,region,2929,1847
-1907,South,region,3439,1520
-1907,Southwest,region,1946,2501
-1907,Northwest,region,5209,1045
-1907,West,region,4030,347
+1907,New England,region,7712,245
+1907,Middle Atlantic,region,6939,375
+1907,East North Central,region,7087,491
+1907,West North Central,region,7223,745
+1907,South Atlantic,region,2929,1847
+1907,East South Central,region,3439,1520
+1907,West South Central,region,1946,2501
+1907,Mountain,region,5209,1045
+1907,Pacific,region,4030,347
 1907,Contiguous US,nation,4800,1082
 1908,Alabama,state,2549,2001
 1908,Arizona,state,2147,2401
@@ -801,15 +801,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1908,West Virginia,state,5145,769
 1908,Wisconsin,state,7589,466
 1908,Wyoming,state,9009,128
-1908,Northeast,region,6951,376
-1908,East North Central,region,6252,564
-1908,Central,region,6422,704
-1908,Southeast,region,6502,796
-1908,West North Central,region,2777,1899
-1908,South,region,3311,1630
-1908,Southwest,region,1996,2437
-1908,Northwest,region,5504,1045
-1908,West,region,4231,456
+1908,New England,region,6951,376
+1908,Middle Atlantic,region,6252,564
+1908,East North Central,region,6422,704
+1908,West North Central,region,6502,796
+1908,South Atlantic,region,2777,1899
+1908,East South Central,region,3311,1630
+1908,West South Central,region,1996,2437
+1908,Mountain,region,5504,1045
+1908,Pacific,region,4231,456
 1908,Contiguous US,nation,4556,1173
 1909,Alabama,state,2616,1938
 1909,Arizona,state,2378,2474
@@ -859,15 +859,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1909,West Virginia,state,5218,649
 1909,Wisconsin,state,8202,451
 1909,Wyoming,state,9241,248
-1909,Northeast,region,7111,235
-1909,East North Central,region,6381,401
-1909,Central,region,6810,601
-1909,Southeast,region,7234,900
-1909,West North Central,region,2815,1814
-1909,South,region,3443,1557
-1909,Southwest,region,2114,2620
-1909,Northwest,region,5668,1138
-1909,West,region,4366,405
+1909,New England,region,7111,235
+1909,Middle Atlantic,region,6381,401
+1909,East North Central,region,6810,601
+1909,West North Central,region,7234,900
+1909,South Atlantic,region,2815,1814
+1909,East South Central,region,3443,1557
+1909,West South Central,region,2114,2620
+1909,Mountain,region,5668,1138
+1909,Pacific,region,4366,405
 1909,Contiguous US,nation,4745,1138
 1910,Alabama,state,2947,1855
 1910,Arizona,state,1937,2985
@@ -917,15 +917,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1910,West Virginia,state,5482,706
 1910,Wisconsin,state,7931,524
 1910,Wyoming,state,8145,215
-1910,Northeast,region,7034,289
-1910,East North Central,region,6439,469
-1910,Central,region,6797,636
-1910,Southeast,region,6750,831
-1910,West North Central,region,3106,1698
-1910,South,region,3791,1480
-1910,Southwest,region,2170,2555
-1910,Northwest,region,4956,1352
-1910,West,region,3924,475
+1910,New England,region,7034,289
+1910,Middle Atlantic,region,6439,469
+1910,East North Central,region,6797,636
+1910,West North Central,region,6750,831
+1910,South Atlantic,region,3106,1698
+1910,East South Central,region,3791,1480
+1910,West South Central,region,2170,2555
+1910,Mountain,region,4956,1352
+1910,Pacific,region,3924,475
 1910,Contiguous US,nation,4679,1141
 1911,Alabama,state,2354,2196
 1911,Arizona,state,2341,2511
@@ -975,15 +975,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1911,West Virginia,state,4912,938
 1911,Wisconsin,state,7695,568
 1911,Wyoming,state,9011,174
-1911,Northeast,region,7101,376
-1911,East North Central,region,6266,606
-1911,Central,region,6409,834
-1911,Southeast,region,6855,1070
-1911,West North Central,region,2682,2128
-1911,South,region,3158,1835
-1911,Southwest,region,2012,2774
-1911,Northwest,region,5573,1122
-1911,West,region,4444,372
+1911,New England,region,7101,376
+1911,Middle Atlantic,region,6266,606
+1911,East North Central,region,6409,834
+1911,West North Central,region,6855,1070
+1911,South Atlantic,region,2682,2128
+1911,East South Central,region,3158,1835
+1911,West South Central,region,2012,2774
+1911,Mountain,region,5573,1122
+1911,Pacific,region,4444,372
 1911,Contiguous US,nation,4596,1307
 1912,Alabama,state,3173,1870
 1912,Arizona,state,2511,2208
@@ -1033,15 +1033,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1912,West Virginia,state,5698,692
 1912,Wisconsin,state,8756,338
 1912,Wyoming,state,9678,97
-1912,Northeast,region,7328,256
-1912,East North Central,region,6629,425
-1912,Central,region,7360,585
-1912,Southeast,region,7591,799
-1912,West North Central,region,3115,1953
-1912,South,region,4049,1519
-1912,Southwest,region,2768,2447
-1912,Northwest,region,5938,946
-1912,West,region,4256,329
+1912,New England,region,7328,256
+1912,Middle Atlantic,region,6629,425
+1912,East North Central,region,7360,585
+1912,West North Central,region,7591,799
+1912,South Atlantic,region,3115,1953
+1912,East South Central,region,4049,1519
+1912,West South Central,region,2768,2447
+1912,Mountain,region,5938,946
+1912,Pacific,region,4256,329
 1912,Contiguous US,nation,5072,1110
 1913,Alabama,state,2622,1905
 1913,Arizona,state,2568,2350
@@ -1091,15 +1091,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1913,West Virginia,state,4936,757
 1913,Wisconsin,state,7767,464
 1913,Wyoming,state,9315,193
-1913,Northeast,region,6468,299
-1913,East North Central,region,5683,481
-1913,Central,region,6364,757
-1913,Southeast,region,6845,1084
-1913,West North Central,region,2574,1802
-1913,South,region,3368,1651
-1913,Southwest,region,2422,2300
-1913,Northwest,region,5844,1053
-1913,West,region,4250,520
+1913,New England,region,6468,299
+1913,Middle Atlantic,region,5683,481
+1913,East North Central,region,6364,757
+1913,West North Central,region,6845,1084
+1913,South Atlantic,region,2574,1802
+1913,East South Central,region,3368,1651
+1913,West South Central,region,2422,2300
+1913,Mountain,region,5844,1053
+1913,Pacific,region,4250,520
 1913,Contiguous US,nation,4515,1162
 1914,Alabama,state,3058,2040
 1914,Arizona,state,2019,2748
@@ -1149,15 +1149,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1914,West Virginia,state,5649,762
 1914,Wisconsin,state,8045,486
 1914,Wyoming,state,8655,196
-1914,Northeast,region,7434,223
-1914,East North Central,region,6712,452
-1914,Central,region,6821,767
-1914,Southeast,region,6919,1069
-1914,West North Central,region,3148,1862
-1914,South,region,3829,1735
-1914,Southwest,region,2515,2419
-1914,Northwest,region,5257,1211
-1914,West,region,3783,428
+1914,New England,region,7434,223
+1914,Middle Atlantic,region,6712,452
+1914,East North Central,region,6821,767
+1914,West North Central,region,6919,1069
+1914,South Atlantic,region,3148,1862
+1914,East South Central,region,3829,1735
+1914,West South Central,region,2515,2419
+1914,Mountain,region,5257,1211
+1914,Pacific,region,3783,428
 1914,Contiguous US,nation,4802,1182
 1915,Alabama,state,2960,2027
 1915,Arizona,state,2469,2386
@@ -1207,15 +1207,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1915,West Virginia,state,5345,601
 1915,Wisconsin,state,7919,192
 1915,Wyoming,state,8913,63
-1915,Northeast,region,6823,235
-1915,East North Central,region,6236,411
-1915,Central,region,6696,414
-1915,Southeast,region,6856,560
-1915,West North Central,region,3077,1857
-1915,South,region,3658,1563
-1915,Southwest,region,2400,2354
-1915,Northwest,region,5531,1051
-1915,West,region,3936,491
+1915,New England,region,6823,235
+1915,Middle Atlantic,region,6236,411
+1915,East North Central,region,6696,414
+1915,West North Central,region,6856,560
+1915,South Atlantic,region,3077,1857
+1915,East South Central,region,3658,1563
+1915,West South Central,region,2400,2354
+1915,Mountain,region,5531,1051
+1915,Pacific,region,3936,491
 1915,Contiguous US,nation,4694,1072
 1916,Alabama,state,2661,1835
 1916,Arizona,state,2275,2404
@@ -1265,15 +1265,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1916,West Virginia,state,5388,707
 1916,Wisconsin,state,8569,583
 1916,Wyoming,state,9597,175
-1916,Northeast,region,7434,315
-1916,East North Central,region,6672,518
-1916,Central,region,6985,782
-1916,Southeast,region,7490,953
-1916,West North Central,region,2887,1769
-1916,South,region,3549,1522
-1916,Southwest,region,2126,2500
-1916,Northwest,region,5712,1070
-1916,West,region,4464,368
+1916,New England,region,7434,315
+1916,Middle Atlantic,region,6672,518
+1916,East North Central,region,6985,782
+1916,West North Central,region,7490,953
+1916,South Atlantic,region,2887,1769
+1916,East South Central,region,3549,1522
+1916,West South Central,region,2126,2500
+1916,Mountain,region,5712,1070
+1916,Pacific,region,4464,368
 1916,Contiguous US,nation,4881,1149
 1917,Alabama,state,3088,1645
 1917,Arizona,state,2354,2537
@@ -1323,15 +1323,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1917,West Virginia,state,6227,551
 1917,Wisconsin,state,9337,310
 1917,Wyoming,state,9462,173
-1917,Northeast,region,8114,368
-1917,East North Central,region,7342,494
-1917,Central,region,7814,475
-1917,Southeast,region,7930,702
-1917,West North Central,region,3325,1620
-1917,South,region,4096,1276
-1917,Southwest,region,2421,2277
-1917,Northwest,region,5757,1165
-1917,West,region,4211,608
+1917,New England,region,8114,368
+1917,Middle Atlantic,region,7342,494
+1917,East North Central,region,7814,475
+1917,West North Central,region,7930,702
+1917,South Atlantic,region,3325,1620
+1917,East South Central,region,4096,1276
+1917,West South Central,region,2421,2277
+1917,Mountain,region,5757,1165
+1917,Pacific,region,4211,608
 1917,Contiguous US,nation,5268,1060
 1918,Alabama,state,2644,1944
 1918,Arizona,state,2395,2567
@@ -1381,15 +1381,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1918,West Virginia,state,5349,725
 1918,Wisconsin,state,7985,443
 1918,Wyoming,state,8926,191
-1918,Northeast,region,7324,289
-1918,East North Central,region,6472,498
-1918,Central,region,6765,715
-1918,Southeast,region,6915,999
-1918,West North Central,region,2878,1803
-1918,South,region,3523,1602
-1918,Southwest,region,2392,2606
-1918,Northwest,region,5505,1195
-1918,West,region,4010,570
+1918,New England,region,7324,289
+1918,Middle Atlantic,region,6472,498
+1918,East North Central,region,6765,715
+1918,West North Central,region,6915,999
+1918,South Atlantic,region,2878,1803
+1918,East South Central,region,3523,1602
+1918,West South Central,region,2392,2606
+1918,Mountain,region,5505,1195
+1918,Pacific,region,4010,570
 1918,Contiguous US,nation,4724,1205
 1919,Alabama,state,2634,2049
 1919,Arizona,state,2543,2470
@@ -1439,15 +1439,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1919,West Virginia,state,5138,809
 1919,Wisconsin,state,8012,590
 1919,Wyoming,state,8971,314
-1919,Northeast,region,6896,315
-1919,East North Central,region,6084,522
-1919,Central,region,6569,838
-1919,Southeast,region,7158,968
-1919,West North Central,region,2723,1954
-1919,South,region,3409,1725
-1919,Southwest,region,2408,2309
-1919,Northwest,region,5698,1217
-1919,West,region,4268,502
+1919,New England,region,6896,315
+1919,Middle Atlantic,region,6084,522
+1919,East North Central,region,6569,838
+1919,West North Central,region,7158,968
+1919,South Atlantic,region,2723,1954
+1919,East South Central,region,3409,1725
+1919,West South Central,region,2408,2309
+1919,Mountain,region,5698,1217
+1919,Pacific,region,4268,502
 1919,Contiguous US,nation,4661,1218
 1920,Alabama,state,3020,1789
 1920,Arizona,state,2499,2304
@@ -1497,15 +1497,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1920,West Virginia,state,5675,578
 1920,Wisconsin,state,8162,401
 1920,Wyoming,state,9205,144
-1920,Northeast,region,7368,297
-1920,East North Central,region,6621,455
-1920,Central,region,6904,589
-1920,Southeast,region,7021,785
-1920,West North Central,region,3096,1706
-1920,South,region,3782,1435
-1920,Southwest,region,2418,2332
-1920,Northwest,region,5651,1065
-1920,West,region,4260,464
+1920,New England,region,7368,297
+1920,Middle Atlantic,region,6621,455
+1920,East North Central,region,6904,589
+1920,West North Central,region,7021,785
+1920,South Atlantic,region,3096,1706
+1920,East South Central,region,3782,1435
+1920,West South Central,region,2418,2332
+1920,Mountain,region,5651,1065
+1920,Pacific,region,4260,464
 1920,Contiguous US,nation,4884,1076
 1921,Alabama,state,2235,2278
 1921,Arizona,state,1983,2505
@@ -1555,15 +1555,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1921,West Virginia,state,4569,925
 1921,Wisconsin,state,7048,790
 1921,Wyoming,state,8206,223
-1921,Northeast,region,6549,385
-1921,East North Central,region,5661,641
-1921,Central,region,5751,1013
-1921,Southeast,region,6090,1147
-1921,West North Central,region,2405,2049
-1921,South,region,2925,1931
-1921,Southwest,region,1699,2689
-1921,Northwest,region,4968,1181
-1921,West,region,3982,506
+1921,New England,region,6549,385
+1921,Middle Atlantic,region,5661,641
+1921,East North Central,region,5751,1013
+1921,West North Central,region,6090,1147
+1921,South Atlantic,region,2405,2049
+1921,East South Central,region,2925,1931
+1921,West South Central,region,1699,2689
+1921,Mountain,region,4968,1181
+1921,Pacific,region,3982,506
 1921,Contiguous US,nation,4122,1348
 1922,Alabama,state,2251,2046
 1922,Arizona,state,2592,2717
@@ -1613,15 +1613,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1922,West Virginia,state,4950,744
 1922,Wisconsin,state,7635,514
 1922,Wyoming,state,9288,243
-1922,Northeast,region,7017,311
-1922,East North Central,region,6145,522
-1922,Central,region,6270,755
-1922,Southeast,region,6651,994
-1922,West North Central,region,2583,1945
-1922,South,region,3071,1682
-1922,Southwest,region,2078,2615
-1922,Northwest,region,5752,1303
-1922,West,region,4431,610
+1922,New England,region,7017,311
+1922,Middle Atlantic,region,6145,522
+1922,East North Central,region,6270,755
+1922,West North Central,region,6651,994
+1922,South Atlantic,region,2583,1945
+1922,East South Central,region,3071,1682
+1922,West South Central,region,2078,2615
+1922,Mountain,region,5752,1303
+1922,Pacific,region,4431,610
 1922,Contiguous US,nation,4540,1265
 1923,Alabama,state,2582,1795
 1923,Arizona,state,2367,2275
@@ -1671,15 +1671,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1923,West Virginia,state,5274,682
 1923,Wisconsin,state,8033,502
 1923,Wyoming,state,9174,190
-1923,Northeast,region,7347,234
-1923,East North Central,region,6443,472
-1923,Central,region,6689,660
-1923,Southeast,region,6821,899
-1923,West North Central,region,2747,1847
-1923,South,region,3390,1473
-1923,Southwest,region,2206,2469
-1923,Northwest,region,5672,1061
-1923,West,region,4022,435
+1923,New England,region,7347,234
+1923,Middle Atlantic,region,6443,472
+1923,East North Central,region,6689,660
+1923,West North Central,region,6821,899
+1923,South Atlantic,region,2747,1847
+1923,East South Central,region,3390,1473
+1923,West South Central,region,2206,2469
+1923,Mountain,region,5672,1061
+1923,Pacific,region,4022,435
 1923,Contiguous US,nation,4662,1138
 1924,Alabama,state,3096,1826
 1924,Arizona,state,2520,2720
@@ -1729,15 +1729,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1924,West Virginia,state,5918,525
 1924,Wisconsin,state,8840,251
 1924,Wyoming,state,9453,137
-1924,Northeast,region,7440,265
-1924,East North Central,region,6787,374
-1924,Central,region,7343,449
-1924,Southeast,region,7536,667
-1924,West North Central,region,3142,1751
-1924,South,region,3956,1450
-1924,Southwest,region,2604,2429
-1924,Northwest,region,5786,1241
-1924,West,region,3997,486
+1924,New England,region,7440,265
+1924,Middle Atlantic,region,6787,374
+1924,East North Central,region,7343,449
+1924,West North Central,region,7536,667
+1924,South Atlantic,region,3142,1751
+1924,East South Central,region,3956,1450
+1924,West South Central,region,2604,2429
+1924,Mountain,region,5786,1241
+1924,Pacific,region,3997,486
 1924,Contiguous US,nation,5019,1077
 1925,Alabama,state,2622,2354
 1925,Arizona,state,2240,2547
@@ -1787,15 +1787,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1925,West Virginia,state,5385,800
 1925,Wisconsin,state,8188,470
 1925,Wyoming,state,8464,180
-1925,Northeast,region,7043,319
-1925,East North Central,region,6411,543
-1925,Central,region,6864,746
-1925,Southeast,region,6951,973
-1925,West North Central,region,2820,2071
-1925,South,region,3457,1923
-1925,Southwest,region,2258,2813
-1925,Northwest,region,5244,1158
-1925,West,region,3796,489
+1925,New England,region,7043,319
+1925,Middle Atlantic,region,6411,543
+1925,East North Central,region,6864,746
+1925,West North Central,region,6951,973
+1925,South Atlantic,region,2820,2071
+1925,East South Central,region,3457,1923
+1925,West South Central,region,2258,2813
+1925,Mountain,region,5244,1158
+1925,Pacific,region,3796,489
 1925,Contiguous US,nation,4634,1298
 1926,Alabama,state,2973,1980
 1926,Arizona,state,2250,2708
@@ -1845,15 +1845,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1926,West Virginia,state,5826,742
 1926,Wisconsin,state,8669,360
 1926,Wyoming,state,8512,175
-1926,Northeast,region,7784,236
-1926,East North Central,region,7016,431
-1926,Central,region,7270,615
-1926,Southeast,region,7119,878
-1926,West North Central,region,3110,1895
-1926,South,region,3832,1650
-1926,Southwest,region,2427,2422
-1926,Northwest,region,5229,1239
-1926,West,region,3414,595
+1926,New England,region,7784,236
+1926,Middle Atlantic,region,7016,431
+1926,East North Central,region,7270,615
+1926,West North Central,region,7119,878
+1926,South Atlantic,region,3110,1895
+1926,East South Central,region,3832,1650
+1926,West South Central,region,2427,2422
+1926,Mountain,region,5229,1239
+1926,Pacific,region,3414,595
 1926,Contiguous US,nation,4858,1178
 1927,Alabama,state,2199,2130
 1927,Arizona,state,2118,2578
@@ -1903,15 +1903,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1927,West Virginia,state,4969,516
 1927,Wisconsin,state,7912,306
 1927,Wyoming,state,9013,105
-1927,Northeast,region,6747,205
-1927,East North Central,region,6111,322
-1927,Central,region,6357,488
-1927,Southeast,region,6884,689
-1927,West North Central,region,2552,1873
-1927,South,region,3020,1604
-1927,Southwest,region,1925,2754
-1927,Northwest,region,5313,1141
-1927,West,region,4007,478
+1927,New England,region,6747,205
+1927,Middle Atlantic,region,6111,322
+1927,East North Central,region,6357,488
+1927,West North Central,region,6884,689
+1927,South Atlantic,region,2552,1873
+1927,East South Central,region,3020,1604
+1927,West South Central,region,1925,2754
+1927,Mountain,region,5313,1141
+1927,Pacific,region,4007,478
 1927,Contiguous US,nation,4421,1138
 1928,Alabama,state,2952,1796
 1928,Arizona,state,2212,2750
@@ -1961,15 +1961,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1928,West Virginia,state,5579,642
 1928,Wisconsin,state,7867,386
 1928,Wyoming,state,8937,123
-1928,Northeast,region,7016,360
-1928,East North Central,region,6318,512
-1928,Central,region,6669,572
-1928,Southeast,region,6641,754
-1928,West North Central,region,2954,1760
-1928,South,region,3722,1433
-1928,Southwest,region,2290,2426
-1928,Northwest,region,5400,1208
-1928,West,region,3796,521
+1928,New England,region,7016,360
+1928,Middle Atlantic,region,6318,512
+1928,East North Central,region,6669,572
+1928,West North Central,region,6641,754
+1928,South Atlantic,region,2954,1760
+1928,East South Central,region,3722,1433
+1928,West South Central,region,2290,2426
+1928,Mountain,region,5400,1208
+1928,Pacific,region,3796,521
 1928,Contiguous US,nation,4630,1125
 1929,Alabama,state,2752,1904
 1929,Arizona,state,2477,2621
@@ -2019,15 +2019,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1929,West Virginia,state,5371,568
 1929,Wisconsin,state,8699,368
 1929,Wyoming,state,9582,243
-1929,Northeast,region,6977,286
-1929,East North Central,region,6234,453
-1929,Central,region,7084,526
-1929,Southeast,region,7568,803
-1929,West North Central,region,2726,1834
-1929,South,region,3605,1501
-1929,Southwest,region,2530,2508
-1929,Northwest,region,5824,1202
-1929,West,region,4059,609
+1929,New England,region,6977,286
+1929,Middle Atlantic,region,6234,453
+1929,East North Central,region,7084,526
+1929,West North Central,region,7568,803
+1929,South Atlantic,region,2726,1834
+1929,East South Central,region,3605,1501
+1929,West South Central,region,2530,2508
+1929,Mountain,region,5824,1202
+1929,Pacific,region,4059,609
 1929,Contiguous US,nation,4789,1153
 1930,Alabama,state,2913,2009
 1930,Arizona,state,2304,2447
@@ -2077,15 +2077,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1930,West Virginia,state,5356,817
 1930,Wisconsin,state,7744,556
 1930,Wyoming,state,9047,209
-1930,Northeast,region,6728,412
-1930,East North Central,region,6128,612
-1930,Central,region,6488,773
-1930,Southeast,region,6711,1035
-1930,West North Central,region,2965,1929
-1930,South,region,3619,1703
-1930,Southwest,region,2547,2543
-1930,Northwest,region,5636,1149
-1930,West,region,3972,498
+1930,New England,region,6728,412
+1930,Middle Atlantic,region,6128,612
+1930,East North Central,region,6488,773
+1930,West North Central,region,6711,1035
+1930,South Atlantic,region,2965,1929
+1930,East South Central,region,3619,1703
+1930,West South Central,region,2547,2543
+1930,Mountain,region,5636,1149
+1930,Pacific,region,3972,498
 1930,Contiguous US,nation,4645,1244
 1931,Alabama,state,2597,2020
 1931,Arizona,state,2360,2805
@@ -2135,15 +2135,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1931,West Virginia,state,4871,917
 1931,Wisconsin,state,6623,707
 1931,Wyoming,state,8448,316
-1931,Northeast,region,6405,426
-1931,East North Central,region,5664,698
-1931,Central,region,5720,912
-1931,Southeast,region,5784,1147
-1931,West North Central,region,2691,2005
-1931,South,region,3232,1717
-1931,Southwest,region,2186,2514
-1931,Northwest,region,5393,1353
-1931,West,region,3681,758
+1931,New England,region,6405,426
+1931,Middle Atlantic,region,5664,698
+1931,East North Central,region,5720,912
+1931,West North Central,region,5784,1147
+1931,South Atlantic,region,2691,2005
+1931,East South Central,region,3232,1717
+1931,West South Central,region,2186,2514
+1931,Mountain,region,5393,1353
+1931,Pacific,region,3681,758
 1931,Contiguous US,nation,4213,1352
 1932,Alabama,state,2605,1960
 1932,Arizona,state,2529,2639
@@ -2193,15 +2193,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1932,West Virginia,state,5031,780
 1932,Wisconsin,state,8017,566
 1932,Wyoming,state,9295,239
-1932,Northeast,region,6616,310
-1932,East North Central,region,5895,539
-1932,Central,region,6520,735
-1932,Southeast,region,7109,980
-1932,West North Central,region,2569,1981
-1932,South,region,3389,1660
-1932,Southwest,region,2355,2461
-1932,Northwest,region,5758,1207
-1932,West,region,4023,494
+1932,New England,region,6616,310
+1932,Middle Atlantic,region,5895,539
+1932,East North Central,region,6520,735
+1932,West North Central,region,7109,980
+1932,South Atlantic,region,2569,1981
+1932,East South Central,region,3389,1660
+1932,West South Central,region,2355,2461
+1932,Mountain,region,5758,1207
+1932,Pacific,region,4023,494
 1932,Contiguous US,nation,4542,1222
 1933,Alabama,state,2366,2142
 1933,Arizona,state,2534,2788
@@ -2251,15 +2251,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1933,West Virginia,state,5042,865
 1933,Wisconsin,state,7787,689
 1933,Wyoming,state,8323,314
-1933,Northeast,region,6919,346
-1933,East North Central,region,6079,612
-1933,Central,region,6335,932
-1933,Southeast,region,6551,1169
-1933,West North Central,region,2595,2075
-1933,South,region,3142,1809
-1933,Southwest,region,1809,2811
-1933,Northwest,region,5427,1325
-1933,West,region,4180,518
+1933,New England,region,6919,346
+1933,Middle Atlantic,region,6079,612
+1933,East North Central,region,6335,932
+1933,West North Central,region,6551,1169
+1933,South Atlantic,region,2595,2075
+1933,East South Central,region,3142,1809
+1933,West South Central,region,1809,2811
+1933,Mountain,region,5427,1325
+1933,Pacific,region,4180,518
 1933,Contiguous US,nation,4438,1359
 1934,Alabama,state,2821,2022
 1934,Arizona,state,1748,2975
@@ -2309,15 +2309,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1934,West Virginia,state,5526,981
 1934,Wisconsin,state,7664,639
 1934,Wyoming,state,7478,311
-1934,Northeast,region,7304,370
-1934,East North Central,region,6573,635
-1934,Central,region,6608,994
-1934,Southeast,region,6466,1334
-1934,West North Central,region,2995,2003
-1934,South,region,3565,1790
-1934,Southwest,region,2079,2837
-1934,Northwest,region,4456,1432
-1934,West,region,3194,604
+1934,New England,region,7304,370
+1934,Middle Atlantic,region,6573,635
+1934,East North Central,region,6608,994
+1934,West North Central,region,6466,1334
+1934,South Atlantic,region,2995,2003
+1934,East South Central,region,3565,1790
+1934,West South Central,region,2079,2837
+1934,Mountain,region,4456,1432
+1934,Pacific,region,3194,604
 1934,Contiguous US,nation,4466,1392
 1935,Alabama,state,2741,1985
 1935,Arizona,state,2324,2530
@@ -2367,15 +2367,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1935,West Virginia,state,5436,745
 1935,Wisconsin,state,8262,518
 1935,Wyoming,state,8698,270
-1935,Northeast,region,7267,367
-1935,East North Central,region,6536,553
-1935,Central,region,6864,701
-1935,Southeast,region,7040,937
-1935,West North Central,region,2949,1913
-1935,South,region,3529,1616
-1935,Southwest,region,2140,2459
-1935,Northwest,region,5395,1204
-1935,West,region,4145,545
+1935,New England,region,7267,367
+1935,Middle Atlantic,region,6536,553
+1935,East North Central,region,6864,701
+1935,West North Central,region,7040,937
+1935,South Atlantic,region,2949,1913
+1935,East South Central,region,3529,1616
+1935,West South Central,region,2140,2459
+1935,Mountain,region,5395,1204
+1935,Pacific,region,4145,545
 1935,Contiguous US,nation,4747,1210
 1936,Alabama,state,2870,2184
 1936,Arizona,state,2142,2899
@@ -2425,15 +2425,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1936,West Virginia,state,5586,977
 1936,Wisconsin,state,8576,711
 1936,Wyoming,state,8741,400
-1936,Northeast,region,7048,310
-1936,East North Central,region,6390,608
-1936,Central,region,7076,994
-1936,Southeast,region,7504,1444
-1936,West North Central,region,2970,2040
-1936,South,region,3765,1954
-1936,Southwest,region,2491,2560
-1936,Northwest,region,5245,1389
-1936,West,region,3662,678
+1936,New England,region,7048,310
+1936,Middle Atlantic,region,6390,608
+1936,East North Central,region,7076,994
+1936,West North Central,region,7504,1444
+1936,South Atlantic,region,2970,2040
+1936,East South Central,region,3765,1954
+1936,West South Central,region,2491,2560
+1936,Mountain,region,5245,1389
+1936,Pacific,region,3662,678
 1936,Contiguous US,nation,4757,1382
 1937,Alabama,state,2758,1925
 1937,Arizona,state,2470,2851
@@ -2483,15 +2483,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1937,West Virginia,state,5527,742
 1937,Wisconsin,state,8431,615
 1937,Wyoming,state,9091,271
-1937,Northeast,region,6756,450
-1937,East North Central,region,6185,623
-1937,Central,region,6967,730
-1937,Southeast,region,7543,1087
-1937,West North Central,region,2886,1858
-1937,South,region,3651,1592
-1937,Southwest,region,2491,2596
-1937,Northwest,region,5639,1357
-1937,West,region,4080,621
+1937,New England,region,6756,450
+1937,Middle Atlantic,region,6185,623
+1937,East North Central,region,6967,730
+1937,West North Central,region,7543,1087
+1937,South Atlantic,region,2886,1858
+1937,East South Central,region,3651,1592
+1937,West South Central,region,2491,2596
+1937,Mountain,region,5639,1357
+1937,Pacific,region,4080,621
 1937,Contiguous US,nation,4774,1266
 1938,Alabama,state,2384,1976
 1938,Arizona,state,2265,2646
@@ -2541,15 +2541,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1938,West Virginia,state,4886,754
 1938,Wisconsin,state,7388,498
 1938,Wyoming,state,8389,233
-1938,Northeast,region,6676,394
-1938,East North Central,region,5930,583
-1938,Central,region,5998,739
-1938,Southeast,region,6251,1087
-1938,West North Central,region,2584,1884
-1938,South,region,3102,1651
-1938,Southwest,region,1941,2621
-1938,Northwest,region,5259,1227
-1938,West,region,3874,580
+1938,New England,region,6676,394
+1938,Middle Atlantic,region,5930,583
+1938,East North Central,region,5998,739
+1938,West North Central,region,6251,1087
+1938,South Atlantic,region,2584,1884
+1938,East South Central,region,3102,1651
+1938,West South Central,region,1941,2621
+1938,Mountain,region,5259,1227
+1938,Pacific,region,3874,580
 1938,Contiguous US,nation,4291,1255
 1939,Alabama,state,2571,1913
 1939,Arizona,state,2184,2736
@@ -2599,15 +2599,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1939,West Virginia,state,5029,870
 1939,Wisconsin,state,7433,602
 1939,Wyoming,state,8122,257
-1939,Northeast,region,7185,399
-1939,East North Central,region,6228,632
-1939,Central,region,6243,825
-1939,Southeast,region,6355,1116
-1939,West North Central,region,2647,2013
-1939,South,region,3336,1688
-1939,Southwest,region,2086,2733
-1939,Northwest,region,5136,1283
-1939,West,region,3649,630
+1939,New England,region,7185,399
+1939,Middle Atlantic,region,6228,632
+1939,East North Central,region,6243,825
+1939,West North Central,region,6355,1116
+1939,South Atlantic,region,2647,2013
+1939,East South Central,region,3336,1688
+1939,West South Central,region,2086,2733
+1939,Mountain,region,5136,1283
+1939,Pacific,region,3649,630
 1939,Contiguous US,nation,4393,1328
 1940,Alabama,state,3289,1624
 1940,Arizona,state,1938,3001
@@ -2657,15 +2657,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1940,West Virginia,state,5870,665
 1940,Wisconsin,state,8380,450
 1940,Wyoming,state,8215,339
-1940,Northeast,region,7610,248
-1940,East North Central,region,6991,411
-1940,Central,region,7148,678
-1940,Southeast,region,7250,928
-1940,West North Central,region,3302,1678
-1940,South,region,4093,1354
-1940,Southwest,region,2575,2213
-1940,Northwest,region,5010,1406
-1940,West,region,3395,575
+1940,New England,region,7610,248
+1940,Middle Atlantic,region,6991,411
+1940,East North Central,region,7148,678
+1940,West North Central,region,7250,928
+1940,South Atlantic,region,3302,1678
+1940,East South Central,region,4093,1354
+1940,West South Central,region,2575,2213
+1940,Mountain,region,5010,1406
+1940,Pacific,region,3395,575
 1940,Contiguous US,nation,4890,1110
 1941,Alabama,state,2888,2163
 1941,Arizona,state,2278,2213
@@ -2715,15 +2715,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1941,West Virginia,state,5243,865
 1941,Wisconsin,state,7297,576
 1941,Wyoming,state,8385,204
-1941,Northeast,region,6726,328
-1941,East North Central,region,6041,544
-1941,Central,region,6185,818
-1941,Southeast,region,6372,1065
-1941,West North Central,region,2885,2056
-1941,South,region,3577,1861
-1941,Southwest,region,2338,2505
-1941,Northwest,region,5292,996
-1941,West,region,3664,452
+1941,New England,region,6726,328
+1941,Middle Atlantic,region,6041,544
+1941,East North Central,region,6185,818
+1941,West North Central,region,6372,1065
+1941,South Atlantic,region,2885,2056
+1941,East South Central,region,3577,1861
+1941,West South Central,region,2338,2505
+1941,Mountain,region,5292,996
+1941,Pacific,region,3664,452
 1941,Contiguous US,nation,4449,1252
 1942,Alabama,state,2919,1792
 1942,Arizona,state,2255,2609
@@ -2773,15 +2773,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1942,West Virginia,state,5371,805
 1942,Wisconsin,state,7866,412
 1942,Wyoming,state,8960,201
-1942,Northeast,region,6795,330
-1942,East North Central,region,6192,535
-1942,Central,region,6575,666
-1942,Southeast,region,6741,810
-1942,West North Central,region,2925,1932
-1942,South,region,3677,1540
-1942,Southwest,region,2317,2284
-1942,Northwest,region,5542,1193
-1942,West,region,3950,529
+1942,New England,region,6795,330
+1942,Middle Atlantic,region,6192,535
+1942,East North Central,region,6575,666
+1942,West North Central,region,6741,810
+1942,South Atlantic,region,2925,1932
+1942,East South Central,region,3677,1540
+1942,West South Central,region,2317,2284
+1942,Mountain,region,5542,1193
+1942,Pacific,region,3950,529
 1942,Contiguous US,nation,4628,1168
 1943,Alabama,state,2921,2032
 1943,Arizona,state,1948,2779
@@ -2831,15 +2831,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1943,West Virginia,state,5635,886
 1943,Wisconsin,state,8452,550
 1943,Wyoming,state,8429,249
-1943,Northeast,region,7320,415
-1943,East North Central,region,6626,660
-1943,Central,region,7068,770
-1943,Southeast,region,7213,966
-1943,West North Central,region,2966,1934
-1943,South,region,3781,1746
-1943,Southwest,region,2381,2570
-1943,Northwest,region,5097,1276
-1943,West,region,3766,498
+1943,New England,region,7320,415
+1943,Middle Atlantic,region,6626,660
+1943,East North Central,region,7068,770
+1943,West North Central,region,7213,966
+1943,South Atlantic,region,2966,1934
+1943,East South Central,region,3781,1746
+1943,West South Central,region,2381,2570
+1943,Mountain,region,5097,1276
+1943,Pacific,region,3766,498
 1943,Contiguous US,nation,4768,1263
 1944,Alabama,state,2719,1964
 1944,Arizona,state,2573,2468
@@ -2889,15 +2889,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1944,West Virginia,state,5484,872
 1944,Wisconsin,state,7632,554
 1944,Wyoming,state,9087,158
-1944,Northeast,region,6986,488
-1944,East North Central,region,6360,707
-1944,Central,region,6553,862
-1944,Southeast,region,6727,918
-1944,West North Central,region,2941,1981
-1944,South,region,3563,1704
-1944,Southwest,region,2270,2484
-1944,Northwest,region,5678,1104
-1944,West,region,4079,422
+1944,New England,region,6986,488
+1944,Middle Atlantic,region,6360,707
+1944,East North Central,region,6553,862
+1944,West North Central,region,6727,918
+1944,South Atlantic,region,2941,1981
+1944,East South Central,region,3563,1704
+1944,West South Central,region,2270,2484
+1944,Mountain,region,5678,1104
+1944,Pacific,region,4079,422
 1944,Contiguous US,nation,4674,1253
 1945,Alabama,state,2677,1957
 1945,Arizona,state,2487,2578
@@ -2947,15 +2947,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1945,West Virginia,state,5280,703
 1945,Wisconsin,state,8193,302
 1945,Wyoming,state,9018,159
-1945,Northeast,region,6850,342
-1945,East North Central,region,6228,509
-1945,Central,region,6788,532
-1945,Southeast,region,7077,699
-1945,West North Central,region,2751,1991
-1945,South,region,3514,1552
-1945,Southwest,region,2150,2426
-1945,Northwest,region,5548,1157
-1945,West,region,4030,579
+1945,New England,region,6850,342
+1945,Middle Atlantic,region,6228,509
+1945,East North Central,region,6788,532
+1945,West North Central,region,7077,699
+1945,South Atlantic,region,2751,1991
+1945,East South Central,region,3514,1552
+1945,West South Central,region,2150,2426
+1945,Mountain,region,5548,1157
+1945,Pacific,region,4030,579
 1945,Contiguous US,nation,4635,1174
 1946,Alabama,state,2296,1716
 1946,Arizona,state,2355,2690
@@ -3005,15 +3005,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1946,West Virginia,state,4681,600
 1946,Wisconsin,state,7292,390
 1946,Wyoming,state,8271,212
-1946,Northeast,region,6545,253
-1946,East North Central,region,5696,418
-1946,Central,region,5884,584
-1946,Southeast,region,6207,848
-1946,West North Central,region,2412,1881
-1946,South,region,2997,1405
-1946,Southwest,region,1945,2510
-1946,Northwest,region,5298,1249
-1946,West,region,4112,551
+1946,New England,region,6545,253
+1946,Middle Atlantic,region,5696,418
+1946,East North Central,region,5884,584
+1946,West North Central,region,6207,848
+1946,South Atlantic,region,2412,1881
+1946,East South Central,region,2997,1405
+1946,West South Central,region,1945,2510
+1946,Mountain,region,5298,1249
+1946,Pacific,region,4112,551
 1946,Contiguous US,nation,4234,1157
 1947,Alabama,state,3000,1884
 1947,Arizona,state,2390,2786
@@ -3063,15 +3063,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1947,West Virginia,state,5514,759
 1947,Wisconsin,state,8094,569
 1947,Wyoming,state,8785,243
-1947,Northeast,region,6918,411
-1947,East North Central,region,6287,572
-1947,Central,region,6851,750
-1947,Southeast,region,7041,1042
-1947,West North Central,region,2986,1945
-1947,South,region,3841,1563
-1947,Southwest,region,2594,2598
-1947,Northwest,region,5437,1264
-1947,West,region,3794,530
+1947,New England,region,6918,411
+1947,Middle Atlantic,region,6287,572
+1947,East North Central,region,6851,750
+1947,West North Central,region,7041,1042
+1947,South Atlantic,region,2986,1945
+1947,East South Central,region,3841,1563
+1947,West South Central,region,2594,2598
+1947,Mountain,region,5437,1264
+1947,Pacific,region,3794,530
 1947,Contiguous US,nation,4729,1252
 1948,Alabama,state,2738,1869
 1948,Arizona,state,2567,2753
@@ -3121,15 +3121,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1948,West Virginia,state,5224,720
 1948,Wisconsin,state,7941,526
 1948,Wyoming,state,8915,229
-1948,Northeast,region,7042,377
-1948,East North Central,region,6298,541
-1948,Central,region,6621,694
-1948,Southeast,region,6973,926
-1948,West North Central,region,2715,2026
-1948,South,region,3554,1550
-1948,Southwest,region,2435,2585
-1948,Northwest,region,5718,1235
-1948,West,region,4324,423
+1948,New England,region,7042,377
+1948,Middle Atlantic,region,6298,541
+1948,East North Central,region,6621,694
+1948,West North Central,region,6973,926
+1948,South Atlantic,region,2715,2026
+1948,East South Central,region,3554,1550
+1948,West South Central,region,2435,2585
+1948,Mountain,region,5718,1235
+1948,Pacific,region,4324,423
 1948,Contiguous US,nation,4713,1223
 1949,Alabama,state,2464,1926
 1949,Arizona,state,2547,2653
@@ -3179,15 +3179,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1949,West Virginia,state,4790,901
 1949,Wisconsin,state,7670,614
 1949,Wyoming,state,8959,218
-1949,Northeast,region,6185,566
-1949,East North Central,region,5564,751
-1949,Central,region,6192,851
-1949,Southeast,region,6845,941
-1949,West North Central,region,2449,2053
-1949,South,region,3203,1606
-1949,Southwest,region,2255,2451
-1949,Northwest,region,5708,1205
-1949,West,region,4265,515
+1949,New England,region,6185,566
+1949,Middle Atlantic,region,5564,751
+1949,East North Central,region,6192,851
+1949,West North Central,region,6845,941
+1949,South Atlantic,region,2449,2053
+1949,East South Central,region,3203,1606
+1949,West South Central,region,2255,2451
+1949,Mountain,region,5708,1205
+1949,Pacific,region,4265,515
 1949,Contiguous US,nation,4403,1290
 1950,Alabama,state,2741,1775
 1950,Arizona,state,1818,2677
@@ -3237,15 +3237,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1950,West Virginia,state,5349,597
 1950,Wisconsin,state,8735,283
 1950,Wyoming,state,8884,94
-1950,Northeast,region,6825,293
-1950,East North Central,region,6280,409
-1950,Central,region,7049,503
-1950,Southeast,region,7546,637
-1950,West North Central,region,2797,1842
-1950,South,region,3600,1388
-1950,Southwest,region,2083,2412
-1950,Northwest,region,5123,1165
-1950,West,region,3861,541
+1950,New England,region,6825,293
+1950,Middle Atlantic,region,6280,409
+1950,East North Central,region,7049,503
+1950,West North Central,region,7546,637
+1950,South Atlantic,region,2797,1842
+1950,East South Central,region,3600,1388
+1950,West South Central,region,2083,2412
+1950,Mountain,region,5123,1165
+1950,Pacific,region,3861,541
 1950,Contiguous US,nation,4654,1104
 1951,Alabama,state,2740,2027
 1951,Arizona,state,2330,2609
@@ -3295,15 +3295,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1951,West Virginia,state,5315,723
 1951,Wisconsin,state,8722,300
 1951,Wyoming,state,9433,133
-1951,Northeast,region,6515,322
-1951,East North Central,region,5985,509
-1951,Central,region,6970,556
-1951,Southeast,region,7653,688
-1951,West North Central,region,2815,1965
-1951,South,region,3622,1623
-1951,Southwest,region,2266,2630
-1951,Northwest,region,5691,1180
-1951,West,region,4012,530
+1951,New England,region,6515,322
+1951,Middle Atlantic,region,5985,509
+1951,East North Central,region,6970,556
+1951,West North Central,region,7653,688
+1951,South Atlantic,region,2815,1965
+1951,East South Central,region,3622,1623
+1951,West South Central,region,2266,2630
+1951,Mountain,region,5691,1180
+1951,Pacific,region,4012,530
 1951,Contiguous US,nation,4691,1194
 1952,Alabama,state,2811,1993
 1952,Arizona,state,2574,2865
@@ -3353,15 +3353,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1952,West Virginia,state,5172,873
 1952,Wisconsin,state,7748,495
 1952,Wyoming,state,8720,230
-1952,Northeast,region,6540,496
-1952,East North Central,region,5934,672
-1952,Central,region,6392,797
-1952,Southeast,region,6785,1003
-1952,West North Central,region,2779,2021
-1952,South,region,3544,1732
-1952,Southwest,region,2198,2469
-1952,Northwest,region,5612,1315
-1952,West,region,4138,575
+1952,New England,region,6540,496
+1952,Middle Atlantic,region,5934,672
+1952,East North Central,region,6392,797
+1952,West North Central,region,6785,1003
+1952,South Atlantic,region,2779,2021
+1952,East South Central,region,3544,1732
+1952,West South Central,region,2198,2469
+1952,Mountain,region,5612,1315
+1952,Pacific,region,4138,575
 1952,Contiguous US,nation,4542,1295
 1953,Alabama,state,2673,2023
 1953,Arizona,state,2245,2607
@@ -3411,15 +3411,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1953,West Virginia,state,4921,889
 1953,Wisconsin,state,7343,542
 1953,Wyoming,state,8096,275
-1953,Northeast,region,5988,367
-1953,East North Central,region,5477,596
-1953,Central,region,6033,822
-1953,Southeast,region,6373,1066
-1953,West North Central,region,2573,2052
-1953,South,region,3364,1745
-1953,Southwest,region,2130,2674
-1953,Northwest,region,5127,1221
-1953,West,region,3827,498
+1953,New England,region,5988,367
+1953,Middle Atlantic,region,5477,596
+1953,East North Central,region,6033,822
+1953,West North Central,region,6373,1066
+1953,South Atlantic,region,2573,2052
+1953,East South Central,region,3364,1745
+1953,West South Central,region,2130,2674
+1953,Mountain,region,5127,1221
+1953,Pacific,region,3827,498
 1953,Contiguous US,nation,4232,1298
 1954,Alabama,state,2738,2192
 1954,Arizona,state,1864,2871
@@ -3469,15 +3469,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1954,West Virginia,state,5179,762
 1954,Wisconsin,state,7619,454
 1954,Wyoming,state,7985,311
-1954,Northeast,region,6639,246
-1954,East North Central,region,5951,489
-1954,Central,region,6248,749
-1954,Southeast,region,6453,1134
-1954,West North Central,region,2801,2011
-1954,South,region,3435,1852
-1954,Southwest,region,1975,2842
-1954,Northwest,region,4862,1331
-1954,West,region,3871,497
+1954,New England,region,6639,246
+1954,Middle Atlantic,region,5951,489
+1954,East North Central,region,6248,749
+1954,West North Central,region,6453,1134
+1954,South Atlantic,region,2801,2011
+1954,East South Central,region,3435,1852
+1954,West South Central,region,1975,2842
+1954,Mountain,region,4862,1331
+1954,Pacific,region,3871,497
 1954,Contiguous US,nation,4378,1300
 1955,Alabama,state,2752,1930
 1955,Arizona,state,2383,2491
@@ -3527,15 +3527,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1955,West Virginia,state,5398,901
 1955,Wisconsin,state,7939,710
 1955,Wyoming,state,9092,261
-1955,Northeast,region,6918,527
-1955,East North Central,region,6196,771
-1955,Central,region,6512,920
-1955,Southeast,region,7004,1120
-1955,West North Central,region,2861,1963
-1955,South,region,3553,1653
-1955,Southwest,region,2181,2588
-1955,Northwest,region,5693,1156
-1955,West,region,4328,480
+1955,New England,region,6918,527
+1955,Middle Atlantic,region,6196,771
+1955,East North Central,region,6512,920
+1955,West North Central,region,7004,1120
+1955,South Atlantic,region,2861,1963
+1955,East South Central,region,3553,1653
+1955,West South Central,region,2181,2588
+1955,Mountain,region,5693,1156
+1955,Pacific,region,4328,480
 1955,Contiguous US,nation,4675,1303
 1956,Alabama,state,2589,1850
 1956,Arizona,state,2253,2790
@@ -3585,15 +3585,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1956,West Virginia,state,5169,617
 1956,Wisconsin,state,7914,420
 1956,Wyoming,state,8551,226
-1956,Northeast,region,7063,272
-1956,East North Central,region,6252,428
-1956,Central,region,6441,642
-1956,Southeast,region,6784,1035
-1956,West North Central,region,2727,1850
-1956,South,region,3344,1545
-1956,Southwest,region,2137,2792
-1956,Northwest,region,5337,1270
-1956,West,region,3982,508
+1956,New England,region,7063,272
+1956,Middle Atlantic,region,6252,428
+1956,East North Central,region,6441,642
+1956,West North Central,region,6784,1035
+1956,South Atlantic,region,2727,1850
+1956,East South Central,region,3344,1545
+1956,West South Central,region,2137,2792
+1956,Mountain,region,5337,1270
+1956,Pacific,region,3982,508
 1956,Contiguous US,nation,4540,1212
 1957,Alabama,state,2538,1891
 1957,Arizona,state,2098,2645
@@ -3643,15 +3643,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1957,West Virginia,state,5128,781
 1957,Wisconsin,state,8011,447
 1957,Wyoming,state,8872,212
-1957,Northeast,region,6496,349
-1957,East North Central,region,5929,581
-1957,Central,region,6578,658
-1957,Southeast,region,6930,904
-1957,West North Central,region,2658,1981
-1957,South,region,3345,1555
-1957,Southwest,region,2182,2401
-1957,Northwest,region,5408,1188
-1957,West,region,3914,574
+1957,New England,region,6496,349
+1957,Middle Atlantic,region,5929,581
+1957,East North Central,region,6578,658
+1957,West North Central,region,6930,904
+1957,South Atlantic,region,2658,1981
+1957,East South Central,region,3345,1555
+1957,West South Central,region,2182,2401
+1957,Mountain,region,5408,1188
+1957,Pacific,region,3914,574
 1957,Contiguous US,nation,4487,1211
 1958,Alabama,state,3428,1798
 1958,Arizona,state,2128,2990
@@ -3701,15 +3701,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1958,West Virginia,state,6092,637
 1958,Wisconsin,state,8063,360
 1958,Wyoming,state,8302,186
-1958,Northeast,region,7283,281
-1958,East North Central,region,6702,469
-1958,Central,region,7003,538
-1958,Southeast,region,6970,775
-1958,West North Central,region,3346,1868
-1958,South,region,4260,1463
-1958,Southwest,region,2720,2470
-1958,Northwest,region,5107,1355
-1958,West,region,3363,735
+1958,New England,region,7283,281
+1958,Middle Atlantic,region,6702,469
+1958,East North Central,region,7003,538
+1958,West North Central,region,6970,775
+1958,South Atlantic,region,3346,1868
+1958,East South Central,region,4260,1463
+1958,West South Central,region,2720,2470
+1958,Mountain,region,5107,1355
+1958,Pacific,region,3363,735
 1958,Contiguous US,nation,4835,1187
 1959,Alabama,state,2893,1912
 1959,Arizona,state,2056,2839
@@ -3759,15 +3759,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1959,West Virginia,state,5248,901
 1959,Wisconsin,state,8271,593
 1959,Wyoming,state,8788,244
-1959,Northeast,region,6691,457
-1959,East North Central,region,5975,729
-1959,Central,region,6686,882
-1959,Southeast,region,7051,974
-1959,West North Central,region,2764,2057
-1959,South,region,3643,1617
-1959,Southwest,region,2532,2395
-1959,Northwest,region,5303,1300
-1959,West,region,3488,691
+1959,New England,region,6691,457
+1959,Middle Atlantic,region,5975,729
+1959,East North Central,region,6686,882
+1959,West North Central,region,7051,974
+1959,South Atlantic,region,2764,2057
+1959,East South Central,region,3643,1617
+1959,West South Central,region,2532,2395
+1959,Mountain,region,5303,1300
+1959,Pacific,region,3488,691
 1959,Contiguous US,nation,4533,1317
 1960,Alabama,state,3347,1819
 1960,Arizona,state,2390,2929
@@ -3817,15 +3817,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1960,West Virginia,state,5903,695
 1960,Wisconsin,state,8086,397
 1960,Wyoming,state,8655,254
-1960,Northeast,region,6877,312
-1960,East North Central,region,6351,493
-1960,Central,region,6927,623
-1960,Southeast,region,7249,857
-1960,West North Central,region,3211,1867
-1960,South,region,4184,1507
-1960,Southwest,region,2664,2435
-1960,Northwest,region,5482,1355
-1960,West,region,3874,687
+1960,New England,region,6877,312
+1960,Middle Atlantic,region,6351,493
+1960,East North Central,region,6927,623
+1960,West North Central,region,7249,857
+1960,South Atlantic,region,3211,1867
+1960,East South Central,region,4184,1507
+1960,West South Central,region,2664,2435
+1960,Mountain,region,5482,1355
+1960,Pacific,region,3874,687
 1960,Contiguous US,nation,4850,1200
 1961,Alabama,state,2888,1522
 1961,Arizona,state,2215,2673
@@ -3875,15 +3875,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1961,West Virginia,state,5544,670
 1961,Wisconsin,state,7815,454
 1961,Wyoming,state,8724,266
-1961,Northeast,region,6921,413
-1961,East North Central,region,6317,640
-1961,Central,region,6642,645
-1961,Southeast,region,6951,778
-1961,West North Central,region,2924,1824
-1961,South,region,3710,1263
-1961,Southwest,region,2420,2167
-1961,Northwest,region,5425,1260
-1961,West,region,3763,664
+1961,New England,region,6921,413
+1961,Middle Atlantic,region,6317,640
+1961,East North Central,region,6642,645
+1961,West North Central,region,6951,778
+1961,South Atlantic,region,2924,1824
+1961,East South Central,region,3710,1263
+1961,West South Central,region,2420,2167
+1961,Mountain,region,5425,1260
+1961,Pacific,region,3763,664
 1961,Contiguous US,nation,4650,1153
 1962,Alabama,state,2992,2002
 1962,Arizona,state,2127,2791
@@ -3933,15 +3933,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1962,West Virginia,state,5694,665
 1962,Wisconsin,state,8195,385
 1962,Wyoming,state,8528,141
-1962,Northeast,region,7288,222
-1962,East North Central,region,6547,431
-1962,Central,region,6915,648
-1962,Southeast,region,7046,873
-1962,West North Central,region,3073,1860
-1962,South,region,3826,1627
-1962,Southwest,region,2377,2639
-1962,Northwest,region,5260,1230
-1962,West,region,3911,509
+1962,New England,region,7288,222
+1962,Middle Atlantic,region,6547,431
+1962,East North Central,region,6915,648
+1962,West North Central,region,7046,873
+1962,South Atlantic,region,3073,1860
+1962,East South Central,region,3826,1627
+1962,West South Central,region,2377,2639
+1962,Mountain,region,5260,1230
+1962,Pacific,region,3911,509
 1962,Contiguous US,nation,4781,1187
 1963,Alabama,state,3265,1815
 1963,Arizona,state,2157,2780
@@ -3991,15 +3991,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1963,West Virginia,state,5976,499
 1963,Wisconsin,state,8215,485
 1963,Wyoming,state,8174,294
-1963,Northeast,region,7105,322
-1963,East North Central,region,6539,450
-1963,Central,region,7030,620
-1963,Southeast,region,6818,1072
-1963,West North Central,region,3190,1764
-1963,South,region,4062,1470
-1963,Southwest,region,2532,2845
-1963,Northwest,region,5132,1293
-1963,West,region,3853,530
+1963,New England,region,7105,322
+1963,Middle Atlantic,region,6539,450
+1963,East North Central,region,7030,620
+1963,West North Central,region,6818,1072
+1963,South Atlantic,region,3190,1764
+1963,East South Central,region,4062,1470
+1963,West South Central,region,2532,2845
+1963,Mountain,region,5132,1293
+1963,Pacific,region,3853,530
 1963,Contiguous US,nation,4815,1208
 1964,Alabama,state,2931,1781
 1964,Arizona,state,2688,2546
@@ -4049,15 +4049,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1964,West Virginia,state,5388,667
 1964,Wisconsin,state,7589,499
 1964,Wyoming,state,9133,228
-1964,Northeast,region,6883,265
-1964,East North Central,region,6121,503
-1964,Central,region,6361,710
-1964,Southeast,region,6648,929
-1964,West North Central,region,2884,1854
-1964,South,region,3635,1496
-1964,Southwest,region,2358,2553
-1964,Northwest,region,5820,1173
-1964,West,region,4155,509
+1964,New England,region,6883,265
+1964,Middle Atlantic,region,6121,503
+1964,East North Central,region,6361,710
+1964,West North Central,region,6648,929
+1964,South Atlantic,region,2884,1854
+1964,East South Central,region,3635,1496
+1964,West South Central,region,2358,2553
+1964,Mountain,region,5820,1173
+1964,Pacific,region,4155,509
 1964,Contiguous US,nation,4633,1187
 1965,Alabama,state,2766,1810
 1965,Arizona,state,2221,2398
@@ -4107,15 +4107,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1965,West Virginia,state,5383,702
 1965,Wisconsin,state,8128,362
 1965,Wyoming,state,8816,140
-1965,Northeast,region,7093,303
-1965,East North Central,region,6362,506
-1965,Central,region,6607,616
-1965,Southeast,region,7013,817
-1965,West North Central,region,2866,1875
-1965,South,region,3547,1525
-1965,Southwest,region,2158,2526
-1965,Northwest,region,5394,1038
-1965,West,region,3916,467
+1965,New England,region,7093,303
+1965,Middle Atlantic,region,6362,506
+1965,East North Central,region,6607,616
+1965,West North Central,region,7013,817
+1965,South Atlantic,region,2866,1875
+1965,East South Central,region,3547,1525
+1965,West South Central,region,2158,2526
+1965,Mountain,region,5394,1038
+1965,Pacific,region,3916,467
 1965,Contiguous US,nation,4628,1153
 1966,Alabama,state,3071,1620
 1966,Arizona,state,2298,2846
@@ -4165,15 +4165,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1966,West Virginia,state,5866,638
 1966,Wisconsin,state,8265,472
 1966,Wyoming,state,8592,276
-1966,Northeast,region,6934,370
-1966,East North Central,region,6423,608
-1966,Central,region,6938,648
-1966,Southeast,region,7228,834
-1966,West North Central,region,3161,1745
-1966,South,region,3941,1344
-1966,Southwest,region,2515,2256
-1966,Northwest,region,5347,1313
-1966,West,region,3714,590
+1966,New England,region,6934,370
+1966,Middle Atlantic,region,6423,608
+1966,East North Central,region,6938,648
+1966,West North Central,region,7228,834
+1966,South Atlantic,region,3161,1745
+1966,East South Central,region,3941,1344
+1966,West South Central,region,2515,2256
+1966,Mountain,region,5347,1313
+1966,Pacific,region,3714,590
 1966,Contiguous US,nation,4785,1144
 1967,Alabama,state,2793,1432
 1967,Arizona,state,2244,2619
@@ -4223,15 +4223,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1967,West Virginia,state,5551,485
 1967,Wisconsin,state,8265,298
 1967,Wyoming,state,8664,165
-1967,Northeast,region,7266,370
-1967,East North Central,region,6525,498
-1967,Central,region,6815,488
-1967,Southeast,region,6924,629
-1967,West North Central,region,2894,1666
-1967,South,region,3568,1143
-1967,Southwest,region,2162,2340
-1967,Northwest,region,5325,1203
-1967,West,region,3876,742
+1967,New England,region,7266,370
+1967,Middle Atlantic,region,6525,498
+1967,East North Central,region,6815,488
+1967,West North Central,region,6924,629
+1967,South Atlantic,region,2894,1666
+1967,East South Central,region,3568,1143
+1967,West South Central,region,2162,2340
+1967,Mountain,region,5325,1203
+1967,Pacific,region,3876,742
 1967,Contiguous US,nation,4678,1091
 1968,Alabama,state,3371,1692
 1968,Arizona,state,2223,2502
@@ -4281,15 +4281,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1968,West Virginia,state,5803,698
 1968,Wisconsin,state,7678,415
 1968,Wyoming,state,8965,137
-1968,Northeast,region,7077,351
-1968,East North Central,region,6378,587
-1968,Central,region,6644,659
-1968,Southeast,region,6895,810
-1968,West North Central,region,3207,1801
-1968,South,region,4101,1422
-1968,Southwest,region,2609,2189
-1968,Northwest,region,5470,1115
-1968,West,region,3749,542
+1968,New England,region,7077,351
+1968,Middle Atlantic,region,6378,587
+1968,East North Central,region,6644,659
+1968,West North Central,region,6895,810
+1968,South Atlantic,region,3207,1801
+1968,East South Central,region,4101,1422
+1968,West South Central,region,2609,2189
+1968,Mountain,region,5470,1115
+1968,Pacific,region,3749,542
 1968,Contiguous US,nation,4766,1125
 1969,Alabama,state,3285,1721
 1969,Arizona,state,2168,2821
@@ -4339,15 +4339,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1969,West Virginia,state,5899,730
 1969,Wisconsin,state,8207,406
 1969,Wyoming,state,8633,268
-1969,Northeast,region,6871,377
-1969,East North Central,region,6348,563
-1969,Central,region,6912,627
-1969,Southeast,region,7232,852
-1969,West North Central,region,3249,1844
-1969,South,region,4087,1475
-1969,Southwest,region,2395,2454
-1969,Northwest,region,5359,1313
-1969,West,region,3904,610
+1969,New England,region,6871,377
+1969,Middle Atlantic,region,6348,563
+1969,East North Central,region,6912,627
+1969,West North Central,region,7232,852
+1969,South Atlantic,region,3249,1844
+1969,East South Central,region,4087,1475
+1969,West South Central,region,2395,2454
+1969,Mountain,region,5359,1313
+1969,Pacific,region,3904,610
 1969,Contiguous US,nation,4811,1192
 1970,Alabama,state,3112,1854
 1970,Arizona,state,2299,2683
@@ -4397,15 +4397,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1970,West Virginia,state,5439,804
 1970,Wisconsin,state,8120,525
 1970,Wyoming,state,8925,257
-1970,Northeast,region,7082,416
-1970,East North Central,region,6362,623
-1970,Central,region,6741,744
-1970,Southeast,region,7162,968
-1970,West North Central,region,3026,1959
-1970,South,region,3853,1551
-1970,Southwest,region,2465,2313
-1970,Northwest,region,5479,1239
-1970,West,region,3811,608
+1970,New England,region,7082,416
+1970,Middle Atlantic,region,6362,623
+1970,East North Central,region,6741,744
+1970,West North Central,region,7162,968
+1970,South Atlantic,region,3026,1959
+1970,East South Central,region,3853,1551
+1970,West South Central,region,2465,2313
+1970,Mountain,region,5479,1239
+1970,Pacific,region,3811,608
 1970,Contiguous US,nation,4736,1230
 1971,Alabama,state,2803,1749
 1971,Arizona,state,2444,2461
@@ -4455,15 +4455,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1971,West Virginia,state,5376,700
 1971,Wisconsin,state,7986,445
 1971,Wyoming,state,8977,210
-1971,Northeast,region,6929,408
-1971,East North Central,region,6172,578
-1971,Central,region,6514,693
-1971,Southeast,region,6911,867
-1971,West North Central,region,2781,1893
-1971,South,region,3559,1465
-1971,Southwest,region,2038,2384
-1971,Northwest,region,5628,1147
-1971,West,region,4283,603
+1971,New England,region,6929,408
+1971,Middle Atlantic,region,6172,578
+1971,East North Central,region,6514,693
+1971,West North Central,region,6911,867
+1971,South Atlantic,region,2781,1893
+1971,East South Central,region,3559,1465
+1971,West South Central,region,2038,2384
+1971,Mountain,region,5628,1147
+1971,Pacific,region,4283,603
 1971,Contiguous US,nation,4623,1192
 1972,Alabama,state,2725,1727
 1972,Arizona,state,2189,2764
@@ -4513,15 +4513,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1972,West Virginia,state,5471,569
 1972,Wisconsin,state,8693,373
 1972,Wyoming,state,8894,154
-1972,Northeast,region,7229,319
-1972,East North Central,region,6463,498
-1972,Central,region,7070,577
-1972,Southeast,region,7403,822
-1972,West North Central,region,2768,1821
-1972,South,region,3599,1412
-1972,Southwest,region,2328,2456
-1972,Northwest,region,5389,1232
-1972,West,region,3943,612
+1972,New England,region,7229,319
+1972,Middle Atlantic,region,6463,498
+1972,East North Central,region,7070,577
+1972,West North Central,region,7403,822
+1972,South Atlantic,region,2768,1821
+1972,East South Central,region,3599,1412
+1972,West South Central,region,2328,2456
+1972,Mountain,region,5389,1232
+1972,Pacific,region,3943,612
 1972,Contiguous US,nation,4750,1157
 1973,Alabama,state,2742,1835
 1973,Arizona,state,2495,2701
@@ -4571,15 +4571,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1973,West Virginia,state,5024,807
 1973,Wisconsin,state,7317,560
 1973,Wyoming,state,8993,193
-1973,Northeast,region,6332,505
-1973,East North Central,region,5697,704
-1973,Central,region,6051,775
-1973,Southeast,region,6500,916
-1973,West North Central,region,2738,1966
-1973,South,region,3446,1560
-1973,Southwest,region,2322,2286
-1973,Northwest,region,5616,1213
-1973,West,region,3956,551
+1973,New England,region,6332,505
+1973,Middle Atlantic,region,5697,704
+1973,East North Central,region,6051,775
+1973,West North Central,region,6500,916
+1973,South Atlantic,region,2738,1966
+1973,East South Central,region,3446,1560
+1973,West South Central,region,2322,2286
+1973,Mountain,region,5616,1213
+1973,Pacific,region,3956,551
 1973,Contiguous US,nation,4406,1235
 1974,Alabama,state,2517,1594
 1974,Arizona,state,2282,2817
@@ -4629,15 +4629,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1974,West Virginia,state,5107,549
 1974,Wisconsin,state,7946,382
 1974,Wyoming,state,8540,208
-1974,Northeast,region,6861,346
-1974,East North Central,region,6081,500
-1974,Central,region,6539,564
-1974,Southeast,region,6753,809
-1974,West North Central,region,2556,1819
-1974,South,region,3317,1273
-1974,Southwest,region,2135,2292
-1974,Northwest,region,5331,1290
-1974,West,region,3867,611
+1974,New England,region,6861,346
+1974,Middle Atlantic,region,6081,500
+1974,East North Central,region,6539,564
+1974,West North Central,region,6753,809
+1974,South Atlantic,region,2556,1819
+1974,East South Central,region,3317,1273
+1974,West South Central,region,2135,2292
+1974,Mountain,region,5331,1290
+1974,Pacific,region,3867,611
 1974,Contiguous US,nation,4464,1130
 1975,Alabama,state,2687,1659
 1975,Arizona,state,2498,2477
@@ -4687,15 +4687,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1975,West Virginia,state,5176,769
 1975,Wisconsin,state,7850,504
 1975,Wyoming,state,9108,200
-1975,Northeast,region,6593,417
-1975,East North Central,region,5865,589
-1975,Central,region,6420,719
-1975,Southeast,region,6944,927
-1975,West North Central,region,2636,1985
-1975,South,region,3466,1425
-1975,Southwest,region,2229,2207
-1975,Northwest,region,5721,1122
-1975,West,region,4195,488
+1975,New England,region,6593,417
+1975,Middle Atlantic,region,5865,589
+1975,East North Central,region,6420,719
+1975,West North Central,region,6944,927
+1975,South Atlantic,region,2636,1985
+1975,East South Central,region,3466,1425
+1975,West South Central,region,2229,2207
+1975,Mountain,region,5721,1122
+1975,Pacific,region,4195,488
 1975,Contiguous US,nation,4538,1175
 1976,Alabama,state,3275,1424
 1976,Arizona,state,2166,2534
@@ -4745,15 +4745,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1976,West Virginia,state,5811,479
 1976,Wisconsin,state,8392,487
 1976,Wyoming,state,8522,226
-1976,Northeast,region,7078,357
-1976,East North Central,region,6467,495
-1976,Central,region,7014,572
-1976,Southeast,region,6929,870
-1976,West North Central,region,3043,1667
-1976,South,region,4036,1149
-1976,Southwest,region,2495,1997
-1976,Northwest,region,5335,1140
-1976,West,region,3707,522
+1976,New England,region,7078,357
+1976,Middle Atlantic,region,6467,495
+1976,East North Central,region,7014,572
+1976,West North Central,region,6929,870
+1976,South Atlantic,region,3043,1667
+1976,East South Central,region,4036,1149
+1976,West South Central,region,2495,1997
+1976,Mountain,region,5335,1140
+1976,Pacific,region,3707,522
 1976,Contiguous US,nation,4764,1036
 1977,Alabama,state,3161,2020
 1977,Arizona,state,2018,2855
@@ -4803,15 +4803,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1977,West Virginia,state,5677,776
 1977,Wisconsin,state,7918,503
 1977,Wyoming,state,8289,251
-1977,Northeast,region,6822,358
-1977,East North Central,region,6212,577
-1977,Central,region,6747,769
-1977,Southeast,region,6744,1042
-1977,West North Central,region,3065,2002
-1977,South,region,3948,1710
-1977,Southwest,region,2364,2675
-1977,Northwest,region,5082,1330
-1977,West,region,3711,609
+1977,New England,region,6822,358
+1977,Middle Atlantic,region,6212,577
+1977,East North Central,region,6747,769
+1977,West North Central,region,6744,1042
+1977,South Atlantic,region,3065,2002
+1977,East South Central,region,3948,1710
+1977,West South Central,region,2364,2675
+1977,Mountain,region,5082,1330
+1977,Pacific,region,3711,609
 1977,Contiguous US,nation,4636,1299
 1978,Alabama,state,3317,1935
 1978,Arizona,state,2161,2840
@@ -4861,15 +4861,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1978,West Virginia,state,5999,744
 1978,Wisconsin,state,8503,442
 1978,Wyoming,state,9177,170
-1978,Northeast,region,7318,328
-1978,East North Central,region,6677,519
-1978,Central,region,7308,692
-1978,Southeast,region,7569,953
-1978,West North Central,region,3182,1958
-1978,South,region,4204,1593
-1978,Southwest,region,2803,2600
-1978,Northwest,region,5384,1267
-1978,West,region,3762,607
+1978,New England,region,7318,328
+1978,Middle Atlantic,region,6677,519
+1978,East North Central,region,7308,692
+1978,West North Central,region,7569,953
+1978,South Atlantic,region,3182,1958
+1978,East South Central,region,4204,1593
+1978,West South Central,region,2803,2600
+1978,Mountain,region,5384,1267
+1978,Pacific,region,3762,607
 1978,Contiguous US,nation,4976,1245
 1979,Alabama,state,3184,1614
 1979,Arizona,state,2372,2733
@@ -4919,15 +4919,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1979,West Virginia,state,5706,551
 1979,Wisconsin,state,8590,379
 1979,Wyoming,state,8976,215
-1979,Northeast,region,6565,386
-1979,East North Central,region,6152,502
-1979,Central,region,7132,572
-1979,Southeast,region,7617,801
-1979,West North Central,region,2981,1808
-1979,South,region,4036,1314
-1979,Southwest,region,2733,2189
-1979,Northwest,region,5581,1240
-1979,West,region,3788,638
+1979,New England,region,6565,386
+1979,Middle Atlantic,region,6152,502
+1979,East North Central,region,7132,572
+1979,West North Central,region,7617,801
+1979,South Atlantic,region,2981,1808
+1979,East South Central,region,4036,1314
+1979,West South Central,region,2733,2189
+1979,Mountain,region,5581,1240
+1979,Pacific,region,3788,638
 1979,Contiguous US,nation,4811,1123
 1980,Alabama,state,3174,2029
 1980,Arizona,state,1892,2740
@@ -4977,15 +4977,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1980,West Virginia,state,5833,786
 1980,Wisconsin,state,8119,498
 1980,Wyoming,state,8343,247
-1980,Northeast,region,7100,434
-1980,East North Central,region,6451,686
-1980,Central,region,6981,769
-1980,Southeast,region,6892,1144
-1980,West North Central,region,3097,2047
-1980,South,region,3992,1739
-1980,Southwest,region,2411,2688
-1980,Northwest,region,5087,1266
-1980,West,region,3591,531
+1980,New England,region,7100,434
+1980,Middle Atlantic,region,6451,686
+1980,East North Central,region,6981,769
+1980,West North Central,region,6892,1144
+1980,South Atlantic,region,3097,2047
+1980,East South Central,region,3992,1739
+1980,West South Central,region,2411,2688
+1980,Mountain,region,5087,1266
+1980,Pacific,region,3591,531
 1980,Contiguous US,nation,4718,1321
 1981,Alabama,state,3126,1793
 1981,Arizona,state,1782,2987
@@ -5035,15 +5035,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1981,West Virginia,state,5852,625
 1981,Wisconsin,state,7646,415
 1981,Wyoming,state,7673,241
-1981,Northeast,region,6815,387
-1981,East North Central,region,6285,563
-1981,Central,region,6633,618
-1981,Southeast,region,6332,859
-1981,West North Central,region,3182,1868
-1981,South,region,3896,1476
-1981,Southwest,region,2192,2446
-1981,Northwest,region,4737,1386
-1981,West,region,3435,740
+1981,New England,region,6815,387
+1981,Middle Atlantic,region,6285,563
+1981,East North Central,region,6633,618
+1981,West North Central,region,6332,859
+1981,South Atlantic,region,3182,1868
+1981,East South Central,region,3896,1476
+1981,West South Central,region,2192,2446
+1981,Mountain,region,4737,1386
+1981,Pacific,region,3435,740
 1981,Contiguous US,nation,4529,1221
 1982,Alabama,state,2622,1755
 1982,Arizona,state,2248,2536
@@ -5093,15 +5093,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1982,West Virginia,state,5256,600
 1982,Wisconsin,state,8228,379
 1982,Wyoming,state,9015,218
-1982,Northeast,region,6908,277
-1982,East North Central,region,6168,444
-1982,Central,region,6731,597
-1982,Southeast,region,7220,797
-1982,West North Central,region,2702,1934
-1982,South,region,3469,1435
-1982,Southwest,region,2253,2464
-1982,Northwest,region,5590,1152
-1982,West,region,4038,521
+1982,New England,region,6908,277
+1982,Middle Atlantic,region,6168,444
+1982,East North Central,region,6731,597
+1982,West North Central,region,7220,797
+1982,South Atlantic,region,2702,1934
+1982,East South Central,region,3469,1435
+1982,West South Central,region,2253,2464
+1982,Mountain,region,5590,1152
+1982,Pacific,region,4038,521
 1982,Contiguous US,nation,4637,1153
 1983,Alabama,state,3278,1684
 1983,Arizona,state,2231,2633
@@ -5151,15 +5151,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1983,West Virginia,state,5533,763
 1983,Wisconsin,state,7874,654
 1983,Wyoming,state,8766,298
-1983,Northeast,region,6489,484
-1983,East North Central,region,5989,687
-1983,Central,region,6581,885
-1983,Southeast,region,7095,1109
-1983,West North Central,region,3053,1897
-1983,South,region,3990,1505
-1983,Southwest,region,2682,2255
-1983,Northwest,region,5400,1209
-1983,West,region,3649,649
+1983,New England,region,6489,484
+1983,Middle Atlantic,region,5989,687
+1983,East North Central,region,6581,885
+1983,West North Central,region,7095,1109
+1983,South Atlantic,region,3053,1897
+1983,East South Central,region,3990,1505
+1983,West South Central,region,2682,2255
+1983,Mountain,region,5400,1209
+1983,Pacific,region,3649,649
 1983,Contiguous US,nation,4642,1254
 1984,Alabama,state,2750,1720
 1984,Arizona,state,2192,2710
@@ -5209,15 +5209,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1984,West Virginia,state,5318,653
 1984,Wisconsin,state,7754,482
 1984,Wyoming,state,9018,237
-1984,Northeast,region,6624,419
-1984,East North Central,region,6029,572
-1984,Central,region,6560,685
-1984,Southeast,region,6780,892
-1984,West North Central,region,2769,1833
-1984,South,region,3548,1421
-1984,Southwest,region,2193,2450
-1984,Northwest,region,5613,1252
-1984,West,region,3740,833
+1984,New England,region,6624,419
+1984,Middle Atlantic,region,6029,572
+1984,East North Central,region,6560,685
+1984,West North Central,region,6780,892
+1984,South Atlantic,region,2769,1833
+1984,East South Central,region,3548,1421
+1984,West South Central,region,2193,2450
+1984,Mountain,region,5613,1252
+1984,Pacific,region,3740,833
 1984,Contiguous US,nation,4518,1230
 1985,Alabama,state,2900,1832
 1985,Arizona,state,2217,2770
@@ -5267,15 +5267,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1985,West Virginia,state,5254,624
 1985,Wisconsin,state,8198,401
 1985,Wyoming,state,9262,213
-1985,Northeast,region,6774,322
-1985,East North Central,region,5947,516
-1985,Central,region,6680,603
-1985,Southeast,region,7319,768
-1985,West North Central,region,2714,1992
-1985,South,region,3690,1502
-1985,Southwest,region,2480,2559
-1985,Northwest,region,5661,1273
-1985,West,region,4028,647
+1985,New England,region,6774,322
+1985,Middle Atlantic,region,5947,516
+1985,East North Central,region,6680,603
+1985,West North Central,region,7319,768
+1985,South Atlantic,region,2714,1992
+1985,East South Central,region,3690,1502
+1985,West South Central,region,2480,2559
+1985,Mountain,region,5661,1273
+1985,Pacific,region,4028,647
 1985,Contiguous US,nation,4646,1223
 1986,Alabama,state,2611,2032
 1986,Arizona,state,1787,2724
@@ -5325,15 +5325,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1986,West Virginia,state,5130,756
 1986,Wisconsin,state,7642,426
 1986,Wyoming,state,8122,219
-1986,Northeast,region,6717,256
-1986,East North Central,region,5943,519
-1986,Central,region,6272,698
-1986,Southeast,region,6421,952
-1986,West North Central,region,2641,2136
-1986,South,region,3368,1706
-1986,Southwest,region,2062,2571
-1986,Northwest,region,4858,1246
-1986,West,region,3350,566
+1986,New England,region,6717,256
+1986,Middle Atlantic,region,5943,519
+1986,East North Central,region,6272,698
+1986,West North Central,region,6421,952
+1986,South Atlantic,region,2641,2136
+1986,East South Central,region,3368,1706
+1986,West South Central,region,2062,2571
+1986,Mountain,region,4858,1246
+1986,Pacific,region,3350,566
 1986,Contiguous US,nation,4274,1272
 1987,Alabama,state,2806,1902
 1987,Arizona,state,2259,2837
@@ -5383,15 +5383,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1987,West Virginia,state,5261,909
 1987,Wisconsin,state,6857,624
 1987,Wyoming,state,8088,193
-1987,Northeast,region,6721,357
-1987,East North Central,region,5955,638
-1987,Central,region,5918,879
-1987,Southeast,region,5873,1048
-1987,West North Central,region,2899,2049
-1987,South,region,3531,1657
-1987,Southwest,region,2292,2334
-1987,Northwest,region,5154,1271
-1987,West,region,3528,593
+1987,New England,region,6721,357
+1987,Middle Atlantic,region,5955,638
+1987,East North Central,region,5918,879
+1987,West North Central,region,5873,1048
+1987,South Atlantic,region,2899,2049
+1987,East South Central,region,3531,1657
+1987,West South Central,region,2292,2334
+1987,Mountain,region,5154,1271
+1987,Pacific,region,3528,593
 1987,Contiguous US,nation,4329,1280
 1988,Alabama,state,3042,1761
 1988,Arizona,state,2025,2904
@@ -5441,15 +5441,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1988,West Virginia,state,5695,812
 1988,Wisconsin,state,7859,770
 1988,Wyoming,state,8188,383
-1988,Northeast,region,6925,487
-1988,East North Central,region,6310,703
-1988,Central,region,6693,934
-1988,Southeast,region,6791,1160
-1988,West North Central,region,3070,1910
-1988,South,region,3889,1516
-1988,Southwest,region,2327,2406
-1988,Northwest,region,5140,1366
-1988,West,region,3506,645
+1988,New England,region,6925,487
+1988,Middle Atlantic,region,6310,703
+1988,East North Central,region,6693,934
+1988,West North Central,region,6791,1160
+1988,South Atlantic,region,3070,1910
+1988,East South Central,region,3889,1516
+1988,West South Central,region,2327,2406
+1988,Mountain,region,5140,1366
+1988,Pacific,region,3506,645
 1988,Contiguous US,nation,4612,1299
 1989,Alabama,state,2916,1635
 1989,Arizona,state,1851,3091
@@ -5499,15 +5499,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1989,West Virginia,state,5610,676
 1989,Wisconsin,state,8365,434
 1989,Wyoming,state,8579,259
-1989,Northeast,region,7063,376
-1989,East North Central,region,6360,571
-1989,Central,region,6947,618
-1989,Southeast,region,7161,805
-1989,West North Central,region,2882,1970
-1989,South,region,3774,1341
-1989,Southwest,region,2421,2293
-1989,Northwest,region,5119,1388
-1989,West,region,3578,584
+1989,New England,region,7063,376
+1989,Middle Atlantic,region,6360,571
+1989,East North Central,region,6947,618
+1989,West North Central,region,7161,805
+1989,South Atlantic,region,2882,1970
+1989,East South Central,region,3774,1341
+1989,West South Central,region,2421,2293
+1989,Mountain,region,5119,1388
+1989,Pacific,region,3578,584
 1989,Contiguous US,nation,4662,1188
 1990,Alabama,state,2234,1948
 1990,Arizona,state,2163,2810
@@ -5557,15 +5557,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1990,West Virginia,state,4492,664
 1990,Wisconsin,state,7170,431
 1990,Wyoming,state,8354,238
-1990,Northeast,region,5999,427
-1990,East North Central,region,5233,568
-1990,Central,region,5782,604
-1990,Southeast,region,6188,901
-1990,West North Central,region,2182,2144
-1990,South,region,2971,1546
-1990,Southwest,region,1925,2559
-1990,Northwest,region,5183,1323
-1990,West,region,3677,717
+1990,New England,region,5999,427
+1990,Middle Atlantic,region,5233,568
+1990,East North Central,region,5782,604
+1990,West North Central,region,6188,901
+1990,South Atlantic,region,2182,2144
+1990,East South Central,region,2971,1546
+1990,West South Central,region,1925,2559
+1990,Mountain,region,5183,1323
+1990,Pacific,region,3677,717
 1990,Contiguous US,nation,4008,1290
 1991,Alabama,state,2552,1974
 1991,Arizona,state,2142,2616
@@ -5615,15 +5615,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1991,West Virginia,state,4756,948
 1991,Wisconsin,state,7545,583
 1991,Wyoming,state,8381,256
-1991,Northeast,region,6094,463
-1991,East North Central,region,5404,745
-1991,Central,region,6015,909
-1991,Southeast,region,6480,1043
-1991,West North Central,region,2454,2182
-1991,South,region,3249,1683
-1991,Southwest,region,2154,2477
-1991,Northwest,region,5245,1208
-1991,West,region,3621,610
+1991,New England,region,6094,463
+1991,Middle Atlantic,region,5404,745
+1991,East North Central,region,6015,909
+1991,West North Central,region,6480,1043
+1991,South Atlantic,region,2454,2182
+1991,East South Central,region,3249,1683
+1991,West South Central,region,2154,2477
+1991,Mountain,region,5245,1208
+1991,Pacific,region,3621,610
 1991,Contiguous US,nation,4182,1347
 1992,Alabama,state,2818,1531
 1992,Arizona,state,2176,2818
@@ -5673,15 +5673,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1992,West Virginia,state,5323,538
 1992,Wisconsin,state,7727,228
 1992,Wyoming,state,8017,122
-1992,Northeast,region,6985,244
-1992,East North Central,region,6225,387
-1992,Central,region,6408,410
-1992,Southeast,region,6431,577
-1992,West North Central,region,2800,1775
-1992,South,region,3542,1227
-1992,Southwest,region,2113,2199
-1992,Northwest,region,5048,1261
-1992,West,region,3248,787
+1992,New England,region,6985,244
+1992,Middle Atlantic,region,6225,387
+1992,East North Central,region,6408,410
+1992,West North Central,region,6431,577
+1992,South Atlantic,region,2800,1775
+1992,East South Central,region,3542,1227
+1992,West South Central,region,2113,2199
+1992,Mountain,region,5048,1261
+1992,Pacific,region,3248,787
 1992,Contiguous US,nation,4392,1078
 1993,Alabama,state,3028,1846
 1993,Arizona,state,2061,2739
@@ -5731,15 +5731,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1993,West Virginia,state,5373,829
 1993,Wisconsin,state,8122,411
 1993,Wyoming,state,9251,80
-1993,Northeast,region,6852,451
-1993,East North Central,region,6194,663
-1993,Central,region,6758,689
-1993,Southeast,region,7330,756
-1993,West North Central,region,2921,2072
-1993,South,region,3816,1556
-1993,Southwest,region,2449,2348
-1993,Northwest,region,5479,1168
-1993,West,region,3602,579
+1993,New England,region,6852,451
+1993,Middle Atlantic,region,6194,663
+1993,East North Central,region,6758,689
+1993,West North Central,region,7330,756
+1993,South Atlantic,region,2921,2072
+1993,East South Central,region,3816,1556
+1993,West South Central,region,2449,2348
+1993,Mountain,region,5479,1168
+1993,Pacific,region,3602,579
 1993,Contiguous US,nation,4657,1232
 1994,Alabama,state,2607,1665
 1994,Arizona,state,2118,3035
@@ -5789,15 +5789,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1994,West Virginia,state,5305,686
 1994,Wisconsin,state,7778,418
 1994,Wyoming,state,7968,289
-1994,Northeast,region,6799,504
-1994,East North Central,region,6188,634
-1994,Central,region,6479,620
-1994,Southeast,region,6666,821
-1994,West North Central,region,2649,1995
-1994,South,region,3446,1373
-1994,Southwest,region,2068,2416
-1994,Northwest,region,4991,1479
-1994,West,region,3694,708
+1994,New England,region,6799,504
+1994,Middle Atlantic,region,6188,634
+1994,East North Central,region,6479,620
+1994,West North Central,region,6666,821
+1994,South Atlantic,region,2649,1995
+1994,East South Central,region,3446,1373
+1994,West South Central,region,2068,2416
+1994,Mountain,region,4991,1479
+1994,Pacific,region,3694,708
 1994,Contiguous US,nation,4428,1251
 1995,Alabama,state,2871,1922
 1995,Arizona,state,1811,2894
@@ -5847,15 +5847,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1995,West Virginia,state,5507,856
 1995,Wisconsin,state,8057,690
 1995,Wyoming,state,8409,218
-1995,Northeast,region,6691,472
-1995,East North Central,region,6075,706
-1995,Central,region,6743,879
-1995,Southeast,region,6960,919
-1995,West North Central,region,2879,2082
-1995,South,region,3678,1597
-1995,Southwest,region,2102,2419
-1995,Northwest,region,4945,1288
-1995,West,region,3314,659
+1995,New England,region,6691,472
+1995,Middle Atlantic,region,6075,706
+1995,East North Central,region,6743,879
+1995,West North Central,region,6960,919
+1995,South Atlantic,region,2879,2082
+1995,East South Central,region,3678,1597
+1995,West South Central,region,2102,2419
+1995,Mountain,region,4945,1288
+1995,Pacific,region,3314,659
 1995,Contiguous US,nation,4465,1314
 1996,Alabama,state,3004,1714
 1996,Arizona,state,1716,3106
@@ -5905,15 +5905,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1996,West Virginia,state,5604,641
 1996,Wisconsin,state,8556,370
 1996,Wyoming,state,8648,252
-1996,Northeast,region,6777,367
-1996,East North Central,region,6247,530
-1996,Central,region,7002,597
-1996,Southeast,region,7496,765
-1996,West North Central,region,3003,1878
-1996,South,region,3821,1415
-1996,Southwest,region,2229,2523
-1996,Northwest,region,4987,1440
-1996,West,region,3392,766
+1996,New England,region,6777,367
+1996,Middle Atlantic,region,6247,530
+1996,East North Central,region,7002,597
+1996,West North Central,region,7496,765
+1996,South Atlantic,region,3003,1878
+1996,East South Central,region,3821,1415
+1996,West South Central,region,2229,2523
+1996,Mountain,region,4987,1440
+1996,Pacific,region,3392,766
 1996,Contiguous US,nation,4629,1223
 1997,Alabama,state,2854,1636
 1997,Arizona,state,2005,3068
@@ -5963,15 +5963,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1997,West Virginia,state,5435,562
 1997,Wisconsin,state,7899,362
 1997,Wyoming,state,8555,219
-1997,Northeast,region,6769,353
-1997,East North Central,region,6070,495
-1997,Central,region,6673,546
-1997,Southeast,region,6892,816
-1997,West North Central,region,2743,1894
-1997,South,region,3690,1338
-1997,Southwest,region,2387,2357
-1997,Northwest,region,5186,1379
-1997,West,region,3305,782
+1997,New England,region,6769,353
+1997,Middle Atlantic,region,6070,495
+1997,East North Central,region,6673,546
+1997,West North Central,region,6892,816
+1997,South Atlantic,region,2743,1894
+1997,East South Central,region,3690,1338
+1997,West South Central,region,2387,2357
+1997,Mountain,region,5186,1379
+1997,Pacific,region,3305,782
 1997,Contiguous US,nation,4478,1190
 1998,Alabama,state,2415,2239
 1998,Arizona,state,2255,2677
@@ -6021,15 +6021,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1998,West Virginia,state,4496,828
 1998,Wisconsin,state,6422,599
 1998,Wyoming,state,8129,300
-1998,Northeast,region,5783,455
-1998,East North Central,region,5035,676
-1998,Central,region,5317,850
-1998,Southeast,region,5871,1072
-1998,West North Central,region,2339,2311
-1998,South,region,3039,1864
-1998,Southwest,region,1964,3034
-1998,Northwest,region,5127,1271
-1998,West,region,3852,663
+1998,New England,region,5783,455
+1998,Middle Atlantic,region,5035,676
+1998,East North Central,region,5317,850
+1998,West North Central,region,5871,1072
+1998,South Atlantic,region,2339,2311
+1998,East South Central,region,3039,1864
+1998,West South Central,region,1964,3034
+1998,Mountain,region,5127,1271
+1998,Pacific,region,3852,663
 1998,Contiguous US,nation,3949,1449
 1999,Alabama,state,2458,1959
 1999,Arizona,state,1823,2850
@@ -6079,15 +6079,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 1999,West Virginia,state,4965,844
 1999,Wisconsin,state,7071,568
 1999,Wyoming,state,7834,234
-1999,Northeast,region,6066,574
-1999,East North Central,region,5574,779
-1999,Central,region,5991,817
-1999,Southeast,region,6028,912
-1999,West North Central,region,2542,2056
-1999,South,region,3172,1665
-1999,Southwest,region,1764,2651
-1999,Northwest,region,4814,1278
-1999,West,region,3661,566
+1999,New England,region,6066,574
+1999,Middle Atlantic,region,5574,779
+1999,East North Central,region,5991,817
+1999,West North Central,region,6028,912
+1999,South Atlantic,region,2542,2056
+1999,East South Central,region,3172,1665
+1999,West South Central,region,1764,2651
+1999,Mountain,region,4814,1278
+1999,Pacific,region,3661,566
 1999,Contiguous US,nation,4108,1329
 2000,Alabama,state,2802,2052
 2000,Arizona,state,1945,3188
@@ -6137,15 +6137,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2000,West Virginia,state,5256,666
 2000,Wisconsin,state,7436,429
 2000,Wyoming,state,8200,352
-2000,Northeast,region,6626,278
-2000,East North Central,region,5982,461
-2000,Central,region,6316,631
-2000,Southeast,region,6542,972
-2000,West North Central,region,2830,1967
-2000,South,region,3575,1659
-2000,Southwest,region,2115,2803
-2000,Northwest,region,4901,1525
-2000,West,region,3510,667
+2000,New England,region,6626,278
+2000,Middle Atlantic,region,5982,461
+2000,East North Central,region,6316,631
+2000,West North Central,region,6542,972
+2000,South Atlantic,region,2830,1967
+2000,East South Central,region,3575,1659
+2000,West South Central,region,2115,2803
+2000,Mountain,region,4901,1525
+2000,Pacific,region,3510,667
 2000,Contiguous US,nation,4376,1285
 2001,Alabama,state,2656,1713
 2001,Arizona,state,2084,3238
@@ -6195,15 +6195,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2001,West Virginia,state,4926,675
 2001,Wisconsin,state,7032,546
 2001,Wyoming,state,7988,388
-2001,Northeast,region,6203,463
-2001,East North Central,region,5527,627
-2001,Central,region,5845,724
-2001,Southeast,region,6261,985
-2001,West North Central,region,2538,1936
-2001,South,region,3347,1466
-2001,Southwest,region,2135,2563
-2001,Northwest,region,4944,1551
-2001,West,region,3592,750
+2001,New England,region,6203,463
+2001,Middle Atlantic,region,5527,627
+2001,East North Central,region,5845,724
+2001,West North Central,region,6261,985
+2001,South Atlantic,region,2538,1936
+2001,East South Central,region,3347,1466
+2001,West South Central,region,2135,2563
+2001,Mountain,region,4944,1551
+2001,Pacific,region,3592,750
 2001,Contiguous US,nation,4156,1297
 2002,Alabama,state,2774,2053
 2002,Arizona,state,1968,3113
@@ -6253,15 +6253,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2002,West Virginia,state,4958,918
 2002,Wisconsin,state,7330,625
 2002,Wyoming,state,8588,338
-2002,Northeast,region,6235,508
-2002,East North Central,region,5533,775
-2002,Central,region,6127,899
-2002,Southeast,region,6527,1036
-2002,West North Central,region,2604,2216
-2002,South,region,3462,1746
-2002,Southwest,region,2265,2531
-2002,Northwest,region,5150,1501
-2002,West,region,3569,679
+2002,New England,region,6235,508
+2002,Middle Atlantic,region,5533,775
+2002,East North Central,region,6127,899
+2002,West North Central,region,6527,1036
+2002,South Atlantic,region,2604,2216
+2002,East South Central,region,3462,1746
+2002,West South Central,region,2265,2531
+2002,Mountain,region,5150,1501
+2002,Pacific,region,3569,679
 2002,Contiguous US,nation,4266,1401
 2003,Alabama,state,2806,1764
 2003,Arizona,state,1857,3227
@@ -6311,15 +6311,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2003,West Virginia,state,5315,667
 2003,Wisconsin,state,7748,470
 2003,Wyoming,state,8021,381
-2003,Northeast,region,6976,477
-2003,East North Central,region,6242,619
-2003,Central,region,6535,620
-2003,Southeast,region,6634,899
-2003,West North Central,region,2822,2015
-2003,South,region,3579,1440
-2003,Southwest,region,2174,2514
-2003,Northwest,region,4780,1579
-2003,West,region,3397,870
+2003,New England,region,6976,477
+2003,Middle Atlantic,region,6242,619
+2003,East North Central,region,6535,620
+2003,West North Central,region,6634,899
+2003,South Atlantic,region,2822,2015
+2003,East South Central,region,3579,1440
+2003,West South Central,region,2174,2514
+2003,Mountain,region,4780,1579
+2003,Pacific,region,3397,870
 2003,Contiguous US,nation,4441,1304
 2004,Alabama,state,2637,1841
 2004,Arizona,state,2009,2937
@@ -6369,15 +6369,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2004,West Virginia,state,4965,730
 2004,Wisconsin,state,7445,332
 2004,Wyoming,state,8033,150
-2004,Northeast,region,6707,367
-2004,East North Central,region,5876,596
-2004,Central,region,6176,585
-2004,Southeast,region,6370,714
-2004,West North Central,region,2667,2064
-2004,South,region,3308,1506
-2004,Southwest,region,2015,2498
-2004,Northwest,region,4990,1309
-2004,West,region,3384,716
+2004,New England,region,6707,367
+2004,Middle Atlantic,region,5876,596
+2004,East North Central,region,6176,585
+2004,West North Central,region,6370,714
+2004,South Atlantic,region,2667,2064
+2004,East South Central,region,3308,1506
+2004,West South Central,region,2015,2498
+2004,Mountain,region,4990,1309
+2004,Pacific,region,3384,716
 2004,Contiguous US,nation,4260,1247
 2005,Alabama,state,2691,1905
 2005,Arizona,state,1860,3004
@@ -6427,15 +6427,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2005,West Virginia,state,5184,955
 2005,Wisconsin,state,7319,678
 2005,Wyoming,state,7964,265
-2005,Northeast,region,6643,599
-2005,East North Central,region,5934,895
-2005,Central,region,6221,944
-2005,Southeast,region,6252,1054
-2005,West North Central,region,2733,2117
-2005,South,region,3397,1667
-2005,Southwest,region,1961,2663
-2005,Northwest,region,4894,1381
-2005,West,region,3422,665
+2005,New England,region,6643,599
+2005,Middle Atlantic,region,5934,895
+2005,East North Central,region,6221,944
+2005,West North Central,region,6252,1054
+2005,South Atlantic,region,2733,2117
+2005,East South Central,region,3397,1667
+2005,West South Central,region,1961,2663
+2005,Mountain,region,4894,1381
+2005,Pacific,region,3422,665
 2005,Contiguous US,nation,4272,1409
 2006,Alabama,state,2534,2037
 2006,Arizona,state,1909,3083
@@ -6485,15 +6485,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2006,West Virginia,state,4819,723
 2006,Wisconsin,state,6880,559
 2006,Wyoming,state,7979,381
-2006,Northeast,region,5881,484
-2006,East North Central,region,5196,697
-2006,Central,region,5702,731
-2006,Southeast,region,5861,1027
-2006,West North Central,region,2440,2073
-2006,South,region,3227,1638
-2006,Southwest,region,1774,2807
-2006,Northwest,region,4926,1472
-2006,West,region,3585,823
+2006,New England,region,5881,484
+2006,Middle Atlantic,region,5196,697
+2006,East North Central,region,5702,731
+2006,West North Central,region,5861,1027
+2006,South Atlantic,region,2440,2073
+2006,East South Central,region,3227,1638
+2006,West South Central,region,1774,2807
+2006,Mountain,region,4926,1472
+2006,Pacific,region,3585,823
 2006,Contiguous US,nation,3979,1387
 2007,Alabama,state,2521,2171
 2007,Arizona,state,1929,3249
@@ -6543,15 +6543,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2007,West Virginia,state,4905,929
 2007,Wisconsin,state,7301,591
 2007,Wyoming,state,7995,409
-2007,Northeast,region,6532,446
-2007,East North Central,region,5741,698
-2007,Central,region,6073,882
-2007,Southeast,region,6425,1093
-2007,West North Central,region,2487,2239
-2007,South,region,3201,1886
-2007,Southwest,region,2085,2487
-2007,Northwest,region,4950,1568
-2007,West,region,3539,723
+2007,New England,region,6532,446
+2007,Middle Atlantic,region,5741,698
+2007,East North Central,region,6073,882
+2007,West North Central,region,6425,1093
+2007,South Atlantic,region,2487,2239
+2007,East South Central,region,3201,1886
+2007,West South Central,region,2085,2487
+2007,Mountain,region,4950,1568
+2007,Pacific,region,3539,723
 2007,Contiguous US,nation,4211,1410
 2008,Alabama,state,2808,1841
 2008,Arizona,state,1970,2998
@@ -6601,15 +6601,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2008,West Virginia,state,5269,681
 2008,Wisconsin,state,8169,459
 2008,Wyoming,state,8744,236
-2008,Northeast,region,6431,462
-2008,East North Central,region,5767,671
-2008,Central,region,6677,683
-2008,Southeast,region,7163,811
-2008,West North Central,region,2672,2013
-2008,South,region,3615,1531
-2008,Southwest,region,2101,2518
-2008,Northwest,region,5244,1391
-2008,West,region,3591,817
+2008,New England,region,6431,462
+2008,Middle Atlantic,region,5767,671
+2008,East North Central,region,6677,683
+2008,West North Central,region,7163,811
+2008,South Atlantic,region,2672,2013
+2008,East South Central,region,3615,1531
+2008,West South Central,region,2101,2518
+2008,Mountain,region,5244,1391
+2008,Pacific,region,3591,817
 2008,Contiguous US,nation,4436,1299
 2009,Alabama,state,2798,1818
 2009,Arizona,state,1864,3118
@@ -6659,15 +6659,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2009,West Virginia,state,5238,632
 2009,Wisconsin,state,7891,321
 2009,Wyoming,state,8630,151
-2009,Northeast,region,6640,349
-2009,East North Central,region,5909,528
-2009,Central,region,6514,533
-2009,Southeast,region,6884,690
-2009,West North Central,region,2770,2054
-2009,South,region,3552,1469
-2009,Southwest,region,2129,2607
-2009,Northwest,region,5145,1398
-2009,West,region,3567,796
+2009,New England,region,6640,349
+2009,Middle Atlantic,region,5909,528
+2009,East North Central,region,6514,533
+2009,West North Central,region,6884,690
+2009,South Atlantic,region,2770,2054
+2009,East South Central,region,3552,1469
+2009,West South Central,region,2129,2607
+2009,Mountain,region,5145,1398
+2009,Pacific,region,3567,796
 2009,Contiguous US,nation,4433,1259
 2010,Alabama,state,3318,2291
 2010,Arizona,state,2005,2942
@@ -6717,15 +6717,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2010,West Virginia,state,5451,1008
 2010,Wisconsin,state,7126,662
 2010,Wyoming,state,8271,226
-2010,Northeast,region,5932,634
-2010,East North Central,region,5538,913
-2010,Central,region,6187,965
-2010,Southeast,region,6602,1085
-2010,West North Central,region,3131,2289
-2010,South,region,3962,1968
-2010,Southwest,region,2430,2764
-2010,Northwest,region,5077,1365
-2010,West,region,3655,571
+2010,New England,region,5932,634
+2010,Middle Atlantic,region,5538,913
+2010,East North Central,region,6187,965
+2010,West North Central,region,6602,1085
+2010,South Atlantic,region,3131,2289
+2010,East South Central,region,3962,1968
+2010,West South Central,region,2430,2764
+2010,Mountain,region,5077,1365
+2010,Pacific,region,3655,571
 2010,Contiguous US,nation,4429,1468
 2011,Alabama,state,2667,2032
 2011,Arizona,state,2152,3124
@@ -6775,15 +6775,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2011,West Virginia,state,4849,892
 2011,Wisconsin,state,7523,586
 2011,Wyoming,state,8645,315
-2011,Northeast,region,6115,553
-2011,East North Central,region,5467,841
-2011,Central,region,6173,857
-2011,Southeast,region,6602,1065
-2011,West North Central,region,2530,2282
-2011,South,region,3356,1719
-2011,Southwest,region,2096,3126
-2011,Northwest,region,5322,1455
-2011,West,region,3860,627
+2011,New England,region,6115,553
+2011,Middle Atlantic,region,5467,841
+2011,East North Central,region,6173,857
+2011,West North Central,region,6602,1065
+2011,South Atlantic,region,2530,2282
+2011,East South Central,region,3356,1719
+2011,West South Central,region,2096,3126
+2011,Mountain,region,5322,1455
+2011,Pacific,region,3860,627
 2011,Contiguous US,nation,4280,1482
 2012,Alabama,state,2209,2035
 2012,Arizona,state,1750,3214
@@ -6833,15 +6833,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2012,West Virginia,state,4532,904
 2012,Wisconsin,state,6451,745
 2012,Wyoming,state,7417,447
-2012,Northeast,region,5564,563
-2012,East North Central,region,4957,819
-2012,Central,region,5357,973
-2012,Southeast,region,5547,1213
-2012,West North Central,region,2276,2183
-2012,South,region,2886,1756
-2012,Southwest,region,1635,2923
-2012,Northwest,region,4571,1581
-2012,West,region,3423,825
+2012,New England,region,5564,563
+2012,Middle Atlantic,region,4957,819
+2012,East North Central,region,5357,973
+2012,West North Central,region,5547,1213
+2012,South Atlantic,region,2276,2183
+2012,East South Central,region,2886,1756
+2012,West South Central,region,1635,2923
+2012,Mountain,region,4571,1581
+2012,Pacific,region,3423,825
 2012,Contiguous US,nation,3739,1502
 2013,Alabama,state,2825,1717
 2013,Arizona,state,2063,3065
@@ -6891,15 +6891,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2013,West Virginia,state,5279,711
 2013,Wisconsin,state,8189,464
 2013,Wyoming,state,8516,348
-2013,Northeast,region,6428,540
-2013,East North Central,region,5825,686
-2013,Central,region,6622,688
-2013,Southeast,region,7164,886
-2013,West North Central,region,2704,2021
-2013,South,region,3658,1432
-2013,Southwest,region,2310,2546
-2013,Northwest,region,5268,1472
-2013,West,region,3389,795
+2013,New England,region,6428,540
+2013,Middle Atlantic,region,5825,686
+2013,East North Central,region,6622,688
+2013,West North Central,region,7164,886
+2013,South Atlantic,region,2704,2021
+2013,East South Central,region,3658,1432
+2013,West South Central,region,2310,2546
+2013,Mountain,region,5268,1472
+2013,Pacific,region,3389,795
 2013,Contiguous US,nation,4444,1312
 2014,Alabama,state,3134,1825
 2014,Arizona,state,1578,3117
@@ -6949,15 +6949,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2014,West Virginia,state,5616,675
 2014,Wisconsin,state,8679,406
 2014,Wyoming,state,8245,206
-2014,Northeast,region,6676,418
-2014,East North Central,region,6189,600
-2014,Central,region,7196,610
-2014,Southeast,region,7330,809
-2014,West North Central,region,2936,2014
-2014,South,region,3943,1487
-2014,Southwest,region,2408,2483
-2014,Northwest,region,4737,1440
-2014,West,region,2787,971
+2014,New England,region,6676,418
+2014,Middle Atlantic,region,6189,600
+2014,East North Central,region,7196,610
+2014,West North Central,region,7330,809
+2014,South Atlantic,region,2936,2014
+2014,East South Central,region,3943,1487
+2014,West South Central,region,2408,2483
+2014,Mountain,region,4737,1440
+2014,Pacific,region,2787,971
 2014,Contiguous US,nation,4535,1298
 2015,Alabama,state,2427,2086
 2015,Arizona,state,1778,3129
@@ -7007,15 +7007,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2015,West Virginia,state,4929,869
 2015,Wisconsin,state,7214,469
 2015,Wyoming,state,7583,285
-2015,Northeast,region,6522,555
-2015,East North Central,region,5760,810
-2015,Central,region,6168,728
-2015,Southeast,region,6108,937
-2015,West North Central,region,2479,2407
-2015,South,region,3230,1712
-2015,Southwest,region,2077,2746
-2015,Northwest,region,4592,1487
-2015,West,region,2904,966
+2015,New England,region,6522,555
+2015,Middle Atlantic,region,5760,810
+2015,East North Central,region,6168,728
+2015,West North Central,region,6108,937
+2015,South Atlantic,region,2479,2407
+2015,East South Central,region,3230,1712
+2015,West South Central,region,2077,2746
+2015,Mountain,region,4592,1487
+2015,Pacific,region,2904,966
 2015,Contiguous US,nation,4078,1483
 2016,Alabama,state,2353,2303
 2016,Arizona,state,1624,3219
@@ -7065,15 +7065,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2016,West Virginia,state,4747,1046
 2016,Wisconsin,state,6850,642
 2016,Wyoming,state,7678,311
-2016,Northeast,region,5931,624
-2016,East North Central,region,5337,892
-2016,Central,region,5701,958
-2016,Southeast,region,5802,1070
-2016,West North Central,region,2455,2409
-2016,South,region,3099,1954
-2016,Southwest,region,1746,2886
-2016,Northwest,region,4616,1503
-2016,West,region,3047,831
+2016,New England,region,5931,624
+2016,Middle Atlantic,region,5337,892
+2016,East North Central,region,5701,958
+2016,West North Central,region,5802,1070
+2016,South Atlantic,region,2455,2409
+2016,East South Central,region,3099,1954
+2016,West South Central,region,1746,2886
+2016,Mountain,region,4616,1503
+2016,Pacific,region,3047,831
 2016,Contiguous US,nation,3879,1549
 2017,Alabama,state,2129,1919
 2017,Arizona,state,1473,3338
@@ -7123,15 +7123,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2017,West Virginia,state,4496,729
 2017,Wisconsin,state,7096,466
 2017,Wyoming,state,7895,292
-2017,Northeast,region,6037,450
-2017,East North Central,region,5316,665
-2017,Central,region,5686,708
-2017,Southeast,region,6013,909
-2017,West North Central,region,2237,2246
-2017,South,region,2840,1584
-2017,Southwest,region,1577,2723
-2017,Northwest,region,4569,1553
-2017,West,region,3193,962
+2017,New England,region,6037,450
+2017,Middle Atlantic,region,5316,665
+2017,East North Central,region,5686,708
+2017,West North Central,region,6013,909
+2017,South Atlantic,region,2237,2246
+2017,East South Central,region,2840,1584
+2017,West South Central,region,1577,2723
+2017,Mountain,region,4569,1553
+2017,Pacific,region,3193,962
 2017,Contiguous US,nation,3833,1418
 2018,Alabama,state,2694,2247
 2018,Arizona,state,1733,3246
@@ -7181,15 +7181,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2018,West Virginia,state,5109,1070
 2018,Wisconsin,state,7797,624
 2018,Wyoming,state,8177,280
-2018,Northeast,region,6328,666
-2018,East North Central,region,5769,890
-2018,Central,region,6433,972
-2018,Southeast,region,6979,1134
-2018,West North Central,region,2641,2409
-2018,South,region,3481,1926
-2018,Southwest,region,2248,2855
-2018,Northwest,region,4806,1575
-2018,West,region,3178,903
+2018,New England,region,6328,666
+2018,Middle Atlantic,region,5769,890
+2018,East North Central,region,6433,972
+2018,West North Central,region,6979,1134
+2018,South Atlantic,region,2641,2409
+2018,East South Central,region,3481,1926
+2018,West South Central,region,2248,2855
+2018,Mountain,region,4806,1575
+2018,Pacific,region,3178,903
 2018,Contiguous US,nation,4292,1571
 2019,Alabama,state,2398,2287
 2019,Arizona,state,2087,2975
@@ -7239,15 +7239,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2019,West Virginia,state,4734,995
 2019,Wisconsin,state,8025,516
 2019,Wyoming,state,8906,246
-2019,Northeast,region,6539,534
-2019,East North Central,region,5736,786
-2019,Central,region,6426,830
-2019,Southeast,region,7084,950
-2019,West North Central,region,2398,2498
-2019,South,region,3183,1887
-2019,Southwest,region,2142,2758
-2019,Northwest,region,5308,1398
-2019,West,region,3571,731
+2019,New England,region,6539,534
+2019,Middle Atlantic,region,5736,786
+2019,East North Central,region,6426,830
+2019,West North Central,region,7084,950
+2019,South Atlantic,region,2398,2498
+2019,East South Central,region,3183,1887
+2019,West South Central,region,2142,2758
+2019,Mountain,region,5308,1398
+2019,Pacific,region,3571,731
 2019,Contiguous US,nation,4327,1484
 2020,Alabama,state,2284,1987
 2020,Arizona,state,1834,3557
@@ -7297,15 +7297,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2020,West Virginia,state,4665,873
 2020,Wisconsin,state,7186,605
 2020,Wyoming,state,8069,356
-2020,Northeast,region,5820,644
-2020,East North Central,region,5199,847
-2020,Central,region,5853,831
-2020,Southeast,region,6326,963
-2020,West North Central,region,2273,2328
-2020,South,region,3066,1636
-2020,Southwest,region,1811,2733
-2020,Northwest,region,4784,1680
-2020,West,region,3200,975
+2020,New England,region,5820,644
+2020,Middle Atlantic,region,5199,847
+2020,East North Central,region,5853,831
+2020,West North Central,region,6326,963
+2020,South Atlantic,region,2273,2328
+2020,East South Central,region,3066,1636
+2020,West South Central,region,1811,2733
+2020,Mountain,region,4784,1680
+2020,Pacific,region,3200,975
 2020,Contiguous US,nation,3920,1503
 2021,Alabama,state,2396,1889
 2021,Arizona,state,1723,3152
@@ -7355,15 +7355,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2021,West Virginia,state,4759,880
 2021,Wisconsin,state,6934,670
 2021,Wyoming,state,7865,413
-2021,Northeast,region,5795,606
-2021,East North Central,region,5264,836
-2021,Central,region,5747,910
-2021,Southeast,region,6060,1092
-2021,West North Central,region,2380,2214
-2021,South,region,3167,1612
-2021,Southwest,region,1912,2643
-2021,Northwest,region,4694,1581
-2021,West,region,3316,952
+2021,New England,region,5795,606
+2021,Middle Atlantic,region,5264,836
+2021,East North Central,region,5747,910
+2021,West North Central,region,6060,1092
+2021,South Atlantic,region,2380,2214
+2021,East South Central,region,3167,1612
+2021,West South Central,region,1912,2643
+2021,Mountain,region,4694,1581
+2021,Pacific,region,3316,952
 2021,Contiguous US,nation,3945,1474
 2022,Alabama,state,2612,2042
 2022,Arizona,state,2061,3187
@@ -7413,15 +7413,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2022,West Virginia,state,5190,815
 2022,Wisconsin,state,7747,536
 2022,Wyoming,state,8441,393
-2022,Northeast,region,6013,647
-2022,East North Central,region,5637,837
-2022,Central,region,6344,817
-2022,Southeast,region,6906,1050
-2022,West North Central,region,2550,2284
-2022,South,region,3435,1729
-2022,Southwest,region,2201,2987
-2022,Northwest,region,5128,1582
-2022,West,region,3353,1004
+2022,New England,region,6013,647
+2022,Middle Atlantic,region,5637,837
+2022,East North Central,region,6344,817
+2022,West North Central,region,6906,1050
+2022,South Atlantic,region,2550,2284
+2022,East South Central,region,3435,1729
+2022,West South Central,region,2201,2987
+2022,Mountain,region,5128,1582
+2022,Pacific,region,3353,1004
 2022,Contiguous US,nation,4268,1530
 2023,Alabama,state,2144,2061
 2023,Arizona,state,2062,3175
@@ -7471,15 +7471,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2023,West Virginia,state,4481,693
 2023,Wisconsin,state,6647,563
 2023,Wyoming,state,8339,256
-2023,Northeast,region,5553,521
-2023,East North Central,region,4957,684
-2023,Central,region,5422,712
-2023,Southeast,region,5919,1046
-2023,West North Central,region,2174,2244
-2023,South,region,2815,1679
-2023,Southwest,region,1721,3124
-2023,Northwest,region,5119,1476
-2023,West,region,3595,738
+2023,New England,region,5553,521
+2023,Middle Atlantic,region,4957,684
+2023,East North Central,region,5422,712
+2023,West North Central,region,5919,1046
+2023,South Atlantic,region,2174,2244
+2023,East South Central,region,2815,1679
+2023,West South Central,region,1721,3124
+2023,Mountain,region,5119,1476
+2023,Pacific,region,3595,738
 2023,Contiguous US,nation,3828,1446
 2024,Alabama,state,2267,2259
 2024,Arizona,state,1910,3493
@@ -7529,15 +7529,15 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2024,West Virginia,state,4306,1002
 2024,Wisconsin,state,6293,587
 2024,Wyoming,state,7573,359
-2024,Northeast,region,5677,620
-2024,East North Central,region,5024,859
-2024,Central,region,5189,899
-2024,Southeast,region,5569,1048
-2024,West North Central,region,2266,2401
-2024,South,region,2872,1880
-2024,Southwest,region,1641,3141
-2024,Northwest,region,4685,1701
-2024,West,region,3304,979
+2024,New England,region,5677,620
+2024,Middle Atlantic,region,5024,859
+2024,East North Central,region,5189,899
+2024,West North Central,region,5569,1048
+2024,South Atlantic,region,2266,2401
+2024,East South Central,region,2872,1880
+2024,West South Central,region,1641,3141
+2024,Mountain,region,4685,1701
+2024,Pacific,region,3304,979
 2024,Contiguous US,nation,3721,1600
 2025,Alabama,state,2507,2085
 2025,Arizona,state,1564,3298
@@ -7587,13 +7587,13 @@ year,area,area_type,heating_degree_days,cooling_degree_days
 2025,West Virginia,state,5054,950
 2025,Wisconsin,state,7343,590
 2025,Wyoming,state,7618,331
-2025,Northeast,region,6296,555
-2025,East North Central,region,5686,788
-2025,Central,region,6142,879
-2025,Southeast,region,6201,1029
-2025,West North Central,region,2554,2286
-2025,South,region,3222,1809
-2025,Southwest,region,1779,2993
-2025,Northwest,region,4473,1567
-2025,West,region,3103,810
+2025,New England,region,6296,555
+2025,Middle Atlantic,region,5686,788
+2025,East North Central,region,6142,879
+2025,West North Central,region,6201,1029
+2025,South Atlantic,region,2554,2286
+2025,East South Central,region,3222,1809
+2025,West South Central,region,1779,2993
+2025,Mountain,region,4473,1567
+2025,Pacific,region,3103,810
 2025,Contiguous US,nation,4059,1502

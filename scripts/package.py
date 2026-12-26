@@ -4,14 +4,14 @@ import json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 F = lambda name, type_, desc, **kw: {"name": name, "type": type_, "description": desc, **kw}
 SRC = "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/"
-AREA = [F("area", "string", "A state, one of NOAA's nine climate regions, or the Contiguous US (the lower 48 states)."),
+AREA = [F("area", "string", "A state, one of the nine Census Bureau divisions (region), or the Contiguous US (the lower 48 states)."),
         F("area_type", "string", "state, region or nation.", constraints={"enum": ["state", "region", "nation"]})]
 HDD = F("heating_degree_days", "integer", "Heating degree days (°F, base 65°F): how far and how long the daily mean temperature fell below 65°F, a measure of heating demand. Population-weighted.")
 CDD = F("cooling_degree_days", "integer", "Cooling degree days (°F, base 65°F): how far and how long the daily mean temperature rose above 65°F, a measure of air-conditioning demand. Population-weighted.")
 pkg = {
     "name": "us-degree-days",
     "title": "US Heating and Cooling Degree Days by State since 1895",
-    "description": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s. 2024 had the fewest heating degree days of any full year since 1895, and 2026 passed 2024's record cooling total by November. Monthly and yearly heating and cooling degree days for each of the lower 48 states, nine climate regions and the contiguous US, from NOAA's National Centers for Environmental Information.",
+    "description": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s. 2024 had the fewest heating degree days of any full year since 1895, and 2026 passed 2024's record cooling total by November. Monthly and yearly heating and cooling degree days for each of the lower 48 states, the nine Census divisions and the contiguous US, from NOAA's National Centers for Environmental Information.",
     "status": "monitored",
     "version": "2026.12.0",
     "keywords": [
@@ -37,7 +37,7 @@ pkg = {
     "views": [{
         "name": "heating-cooling",
         "title": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s",
-        "description": "Heating degree days (blue) and cooling degree days (orange) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating degree days of any full year; 2026 passed 2024's record cooling total by November.",
+        "description": "Heating degree days (grey) and cooling degree days (black) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating degree days of any full year; 2026 passed 2024's record cooling total by November.",
         "resourceName": "annual",
         "specType": "plot",
         "spec": {
@@ -45,12 +45,12 @@ pkg = {
             "x": {"tickFormat": "d", "label": "Year"},
             "y": {"grid": True, "label": "Degree days (°F)", "domain": [0, 5500]},
             "marks": [
-                {"type": "line", "x": "year", "y": "heating_degree_days", "stroke": "#2563eb", "strokeWidth": 2,
+                {"type": "line", "x": "year", "y": "heating_degree_days", "stroke": "#8b929d", "strokeWidth": 1.5,
                  "filter": {"field": "area", "eq": "Contiguous US"}},
-                {"type": "line", "x": "year", "y": "cooling_degree_days", "stroke": "#ea580c", "strokeWidth": 2,
+                {"type": "line", "x": "year", "y": "cooling_degree_days", "stroke": "#111827", "strokeWidth": 1.5,
                  "filter": {"field": "area", "eq": "Contiguous US"}},
                 {"type": "text", "staticData": [{"x": 1960, "y": 5150, "t": "Heating"}, {"x": 1960, "y": 1700, "t": "Cooling"}],
-                 "x": "x", "y": "y", "text": "t", "fontSize": 13},
+                 "x": "x", "y": "y", "text": "t", "fontSize": 11},
             ],
         },
     }],

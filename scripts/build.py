@@ -13,10 +13,21 @@ STATES = ["Alabama", "Arizona", "Arkansas", "California", "Colorado", "Connectic
           "South Carolina", "South Dakota", "Tennessee", "Texas", "Utah", "Vermont", "Virginia", "Washington", "West Virginia",
           "Wisconsin", "Wyoming"]
 AREAS = {f"{i:03d}": (s, "state") for i, s in enumerate(STATES, 1)}
-AREAS.update({"101": ("Northeast", "region"), "102": ("East North Central", "region"), "103": ("Central", "region"),
-              "104": ("Southeast", "region"), "105": ("West North Central", "region"), "106": ("South", "region"),
-              "107": ("Southwest", "region"), "108": ("Northwest", "region"), "109": ("West", "region"),
-              "110": ("Contiguous US", "nation")})
+# In the degree day files, codes 101-109 are the nine Census Bureau divisions, not the NOAA climate regions the readme
+# lists for those codes: only the divisions match the averages of the states, weighted by 2010 population.
+DIVISIONS = {
+    "101": ("New England", "Connecticut|Maine|Massachusetts|New Hampshire|Rhode Island|Vermont"),
+    "102": ("Middle Atlantic", "New Jersey|New York|Pennsylvania"),
+    "103": ("East North Central", "Illinois|Indiana|Michigan|Ohio|Wisconsin"),
+    "104": ("West North Central", "Iowa|Kansas|Minnesota|Missouri|Nebraska|North Dakota|South Dakota"),
+    "105": ("South Atlantic", "Delaware|Florida|Georgia|Maryland|North Carolina|South Carolina|Virginia|West Virginia"),
+    "106": ("East South Central", "Alabama|Kentucky|Mississippi|Tennessee"),
+    "107": ("West South Central", "Arkansas|Louisiana|Oklahoma|Texas"),
+    "108": ("Mountain", "Arizona|Colorado|Idaho|Montana|Nevada|New Mexico|Utah|Wyoming"),
+    "109": ("Pacific", "California|Oregon|Washington"),
+}
+AREAS.update({code: (name, "region") for code, (name, _) in DIVISIONS.items()})
+AREAS["110"] = ("Contiguous US", "nation")
 MISSING = -9999.0
 
 
@@ -61,6 +72,14 @@ def main():
         if MISSING not in h:
             annual.append({"year": year, "area": name, "area_type": kind,
                            "heating_degree_days": int(sum(h)), "cooling_degree_days": int(sum(c))})
+    # A division's average must lie between its lowest and highest state; stops if NCEI ever changes what the codes mean
+    year_of = {(r["year"], r["area"]): r for r in annual}
+    for year in {r["year"] for r in annual}:
+        for name, members in DIVISIONS.values():
+            for col in ("heating_degree_days", "cooling_degree_days"):
+                v = [year_of[(year, s)][col] for s in members.split("|")]
+                if not min(v) - 12 <= year_of[(year, name)][col] <= max(v) + 12:
+                    raise SystemExit(f"{name} {year}: {col} outside the range of its states; check the region codes")
     monthly.sort(key=lambda r: (r["month"], order.index(next(k for k, v in AREAS.items() if v[0] == r["area"]))))
     for path, rows in (("degree-days-monthly.csv", monthly), ("degree-days-annual.csv", annual)):
         with open(ROOT / "data" / path, "w", newline="") as f:
