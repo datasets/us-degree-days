@@ -37,7 +37,7 @@ pkg = {
     "views": [{
         "name": "heating-cooling",
         "title": "Where Americans live, the weather now calls for about 16% less heating and 29% more cooling than in the early 1900s",
-        "description": "Heating degree days (grey) and cooling degree days (black) per year in the contiguous US, population-weighted, 1895 to 2025. 2024 had the fewest heating degree days of any full year; 2026 passed 2024's record cooling total by November.",
+        "description": "Heating degree days (grey) and cooling degree days (black) per year in the contiguous US, population-weighted, since 1895. 2024 had the fewest heating degree days of any full year; 2026 passed 2024's record cooling total by November.",
         "resourceName": "annual",
         "specType": "plot",
         "spec": {
