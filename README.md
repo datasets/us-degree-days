@@ -2,7 +2,7 @@ Where Americans live, the weather now calls for about 16% less heating and 29% m
 
 ## What stands out
 
-- **Heating needs fell most, in percentage terms, across the southern tier.** Comparing 2016-2025 with 1901-1930, Florida needs about 36% less heating, California 23%, Arizona 22% and Texas 21%; the northern Plains (Montana, the Dakotas) about 9% less.
+- **Heating needs fell most, in percentage terms, in Florida, California, Arizona and Texas.** Comparing 2016-2025 with 1901-1930, Florida needs about 36% less heating, California 23%, Arizona 22% and Texas 21%. New Jersey and Rhode Island come next, with 19%; the northern Plains (Montana, the Dakotas) about 9% less.
 - **Cooling rose most, in degree days, where it was already hot.** Florida gained about 900 cooling degree days a year and Arizona about 750; in New England, Washington and Oregon cooling at least doubled, from a low base.
 - **Records keep falling.** Ten states had their lowest heating degree days of any full year in 2024; by November 2026, 11 states, among them Texas, California and Arizona, had already passed their highest full-year cooling total on record.
 
